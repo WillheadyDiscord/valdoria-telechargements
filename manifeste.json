@@ -8,6 +8,10 @@
   },
   "nouvelles": [
     {
+      "titre": "Un HUD plus travaillé",
+      "texte": "Moulures dorées, cases en bois sombre, médaillons et écu à rameaux : le HUD fait peau neuve."
+    },
+    {
       "titre": "Les cinq armes de départ",
       "texte": "Lame d'écuyer, Branche d'apprenti, Arc de pisteur, Croc de ruelle et Cloche de novice. Tu les trouves dans l'onglet Combat du mode créatif."
     },
@@ -27,9 +31,9 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.3.0.jar",
-      "sha256": "78420df335a34922f485c11e159cce412ab8664fc822a9ba3c32db59f94c46f0",
-      "taille": 403867
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.4.0.jar",
+      "sha256": "58ee28525b62756f575c736ef4c8ef7730f09737a50fce9aad304e4cacf8a228",
+      "taille": 901058
     }
   ],
   "launcher": {
