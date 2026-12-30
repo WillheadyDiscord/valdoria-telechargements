@@ -17,7 +17,7 @@
     },
     {
       "titre": "Valdoria a sa musique",
-      "texte": "Sept musiques composées pour le royaume, et une ambiance sonore pour chaque lieu : la ville, les trois zones de la forêt et l'arène de L'Assoupi. Le volume se règle dans les options du jeu, avec Musique et Ambiance."
+      "texte": "Sept musiques composées pour le royaume : la ville, les trois zones de la forêt, le combat contre L'Assoupi et la victoire. Le volume se règle dans les options du jeu, avec Musique."
     },
     {
       "titre": "La vie des monstres s'affiche",
@@ -99,9 +99,9 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.18.0.jar",
-      "sha256": "3681d963835d8204f292de01df375f87e809e72912c0160a5e498c480bbc153f",
-      "taille": 21922985
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.18.1.jar",
+      "sha256": "fc3bdd96a62c54df61a040052aa33c1a804213ed8971cc58c76009e92a5c3240",
+      "taille": 19415084
     }
   ],
   "monde": {
