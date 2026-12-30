@@ -8,6 +8,10 @@
   },
   "nouvelles": [
     {
+      "titre": "Trois marchands ouvrent boutique",
+      "texte": "En ville, Perrine vend de quoi manger, Basile des fioles de soin et de mana, et Isaure rachète tes minerais contre des pièces. Clic droit pour leur parler."
+    },
+    {
       "titre": "Valdoria a sa musique",
       "texte": "Sept musiques composées pour le royaume, et une ambiance sonore pour chaque lieu : la ville, les trois zones de la forêt et l'arène de L'Assoupi. Le volume se règle dans les options du jeu, avec Musique et Ambiance."
     },
@@ -91,16 +95,16 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.16.0.jar",
-      "sha256": "89651d0fb62a4813b6aa509912fd562ff1abfc9c4975d19dd60bf0df736eb62b",
-      "taille": 19648496
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.17.0.jar",
+      "sha256": "62c5d4950b8be3413645e34790ec06377ad0a288c91c47203773b92dd472c9a9",
+      "taille": 21120649
     }
   ],
   "monde": {
     "nom": "Royaume de Valdoria",
-    "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/royaume-44461686.zip",
-    "sha256": "4446168649635acc3fbfe4cc3407c27e322ad5531f13260c91d64ddd7083d96f",
-    "taille": 4610805
+    "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/royaume-130dadf6.zip",
+    "sha256": "130dadf6ae1c9ad274a2903d333e689b3f446a6ce3656b88da46322fdd4143ea",
+    "taille": 4610853
   },
   "launcher": {
     "version": "0.1.3",
