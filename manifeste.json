@@ -8,6 +8,10 @@
   },
   "nouvelles": [
     {
+      "titre": "Deviens mineur",
+      "texte": "Prends la vieille pioche à l'entrée de la grotte de la forêt, puis garde le clic gauche sur un filon. Fer-mousse, ambre vive et cœur-de-souche repoussent après quelques minutes."
+    },
+    {
       "titre": "Les maisons ouvrent leurs portes",
       "texte": "Les 36 maisons de la ville se visitent, avec leurs étages, leurs chambres et leurs boutiques. La tour des mages, la guilde et la taverne aussi."
     },
@@ -71,16 +75,16 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.11.0.jar",
-      "sha256": "208c7113366f160ad0b66daf84da19d81b20a28dbf4bc55daaa06c66b400bcc8",
-      "taille": 9182863
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.12.0.jar",
+      "sha256": "3e1dacda934763b3107223ac32ca3225b36db6e3a95bc6fc1fcc9c30fb220714",
+      "taille": 9307744
     }
   ],
   "monde": {
     "nom": "Royaume de Valdoria",
-    "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/royaume-603486d7.zip",
-    "sha256": "603486d7023b94c3724e07eb7d4e58042259bafa8a7ed847c3ecf6f44fde95da",
-    "taille": 4610355
+    "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/royaume-44461686.zip",
+    "sha256": "4446168649635acc3fbfe4cc3407c27e322ad5531f13260c91d64ddd7083d96f",
+    "taille": 4610805
   },
   "launcher": {
     "version": "0.1.3",
