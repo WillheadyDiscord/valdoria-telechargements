@@ -8,6 +8,10 @@
   },
   "nouvelles": [
     {
+      "titre": "Le HUD de Valdoria",
+      "texte": "La vie, la nourriture et la barre d'objets ont leur propre style. Les jauges s'effacent quand tu n'en as pas besoin."
+    },
+    {
       "titre": "Launcher 0.1.2",
       "texte": "Minecraft démarre maintenant en français à la première installation."
     },
@@ -19,9 +23,9 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.1.0.jar",
-      "sha256": "f66559a3defbec9b3cb57e2727e993e56bb5581af6f0b59e3013abb4030df64d",
-      "taille": 17518
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.2.0.jar",
+      "sha256": "2bb713093263fb95d00fa8c02bc35cd42f841612182ee6911513e35cb0b704f9",
+      "taille": 349736
     }
   ],
   "launcher": {
