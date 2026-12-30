@@ -8,6 +8,10 @@
   },
   "nouvelles": [
     {
+      "titre": "Les maisons ouvrent leurs portes",
+      "texte": "Les 36 maisons de la ville se visitent, avec leurs étages, leurs chambres et leurs boutiques. La tour des mages, la guilde et la taverne aussi."
+    },
+    {
       "titre": "Rejoins une classe chez son mentor",
       "texte": "Parle à l'un des cinq mentors de la ville pour rejoindre son ordre et recevoir ton arme. Tu peux changer quand tu veux : ton ancien mentor garde ton équipement jusqu'à ton retour."
     },
@@ -74,9 +78,9 @@
   ],
   "monde": {
     "nom": "Royaume de Valdoria",
-    "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/royaume-e6dc6d11.zip",
-    "sha256": "e6dc6d114bcc48063509fc3b6342853aa6919a42866f98cc14c38aaf1c5de41d",
-    "taille": 4601993
+    "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/royaume-603486d7.zip",
+    "sha256": "603486d7023b94c3724e07eb7d4e58042259bafa8a7ed847c3ecf6f44fde95da",
+    "taille": 4610355
   },
   "launcher": {
     "version": "0.1.3",
