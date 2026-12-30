@@ -8,6 +8,10 @@
   },
   "nouvelles": [
     {
+      "titre": "Les compétences des classes",
+      "texte": "Deux compétences par classe, avec du mana. Tape /classe chevalier, mage, archer, voleur ou pretre pour recevoir ton arme, puis utilise les touches R et C."
+    },
+    {
       "titre": "Les armes de la forêt",
       "texte": "Lame de ronces, Bâton de souche, Arc tisse-brume, Croc de loup-ronce et Cloche moussue. Tu les trouves dans l'onglet Combat du mode créatif."
     },
@@ -47,9 +51,9 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.7.0.jar",
-      "sha256": "d869f95fef9e7f9b6fc6c3665530660d9c9ff8051d6d879a43049de91bc6cef1",
-      "taille": 4009186
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.8.0.jar",
+      "sha256": "649787dc2e81ba9c0d2d5fbf3710f02cd06498849b8bd5a44278926e9691daea",
+      "taille": 5407528
     }
   ],
   "launcher": {
