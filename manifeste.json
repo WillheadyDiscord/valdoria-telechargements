@@ -8,6 +8,10 @@
   },
   "nouvelles": [
     {
+      "titre": "Une troisième compétence au rang E",
+      "texte": "Passe l'épreuve du rang E à la guilde pour débloquer une nouvelle compétence, touche V : Cri de guerre, Pluie de météores, Volée céleste, Danse des ombres ou Sanctuaire, selon ta classe."
+    },
+    {
       "titre": "Trois marchands ouvrent boutique",
       "texte": "En ville, Perrine vend de quoi manger, Basile des fioles de soin et de mana, et Isaure rachète tes minerais contre des pièces. Clic droit pour leur parler."
     },
@@ -95,9 +99,9 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.17.0.jar",
-      "sha256": "62c5d4950b8be3413645e34790ec06377ad0a288c91c47203773b92dd472c9a9",
-      "taille": 21120649
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.18.0.jar",
+      "sha256": "3681d963835d8204f292de01df375f87e809e72912c0160a5e498c480bbc153f",
+      "taille": 21922985
     }
   ],
   "monde": {
