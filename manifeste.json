@@ -8,6 +8,10 @@
   },
   "nouvelles": [
     {
+      "titre": "Une tenue complète pour chaque classe",
+      "texte": "Tête, torse, jambes et bottes : chaque classe a sa tenue. Ton mentor te la remet avec ton arme. Si tu as déjà une classe, reparle-lui pour la recevoir."
+    },
+    {
       "titre": "L'Assoupi et les monstres de la forêt",
       "texte": "Gelées d'ambre, loups-ronces, tisse-brumes et souches-marcheuses rôdent dans la forêt. Et dans l'Arbre-cœur, touche le cristal si tu oses réveiller L'Assoupi : celui qui le bat gagne l'arme de la forêt de sa classe."
     },
@@ -79,9 +83,9 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.13.0.jar",
-      "sha256": "dfeb32d23a3404e51c6694a35822b308738941c39429cc61f02f603bee96ee05",
-      "taille": 9915182
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.14.0.jar",
+      "sha256": "9dfa0382450a336a40eafd2ff22dd1b03667fcbac399b90305fa852b963669b6",
+      "taille": 9992999
     }
   ],
   "monde": {
