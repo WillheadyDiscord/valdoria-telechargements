@@ -8,6 +8,10 @@
   },
   "nouvelles": [
     {
+      "titre": "Les armes de la forêt",
+      "texte": "Lame de ronces, Bâton de souche, Arc tisse-brume, Croc de loup-ronce et Cloche moussue. Tu les trouves dans l'onglet Combat du mode créatif."
+    },
+    {
       "titre": "Des habitants à qui parler",
       "texte": "Le roi, les cinq mentors, l'aubergiste et la réceptionniste de la guilde prennent vie. Clic droit pour leur parler. Ils arrivent avec le monde de la ville."
     },
@@ -43,9 +47,9 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.6.0.jar",
-      "sha256": "e5991f26839583c6993c393a32f247d987126e36a5ffdf05dc562ba05ca419d0",
-      "taille": 3953463
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.7.0.jar",
+      "sha256": "d869f95fef9e7f9b6fc6c3665530660d9c9ff8051d6d879a43049de91bc6cef1",
+      "taille": 4009186
     }
   ],
   "launcher": {
