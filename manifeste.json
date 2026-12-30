@@ -8,6 +8,10 @@
   },
   "nouvelles": [
     {
+      "titre": "Des habitants à qui parler",
+      "texte": "Le roi, les cinq mentors, l'aubergiste et la réceptionniste de la guilde prennent vie. Clic droit pour leur parler. Ils arrivent avec le monde de la ville."
+    },
+    {
       "titre": "Armes mieux tenues",
       "texte": "Les armes sont plus grandes, les bâtons sont tenus plus haut et l'arc se tend mieux."
     },
@@ -39,9 +43,9 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.5.1.jar",
-      "sha256": "1414e0204d51be50d89d0e2304f2ff57a4afca11bc9be20c455b7d694a0a8f74",
-      "taille": 957799
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.6.0.jar",
+      "sha256": "e5991f26839583c6993c393a32f247d987126e36a5ffdf05dc562ba05ca419d0",
+      "taille": 3953463
     }
   ],
   "launcher": {
