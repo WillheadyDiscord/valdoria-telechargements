@@ -8,6 +8,10 @@
   },
   "nouvelles": [
     {
+      "titre": "Les quêtes de rang E",
+      "texte": "Quatre nouvelles quêtes au tableau de la guilde : une meute à chasser, du fer-mousse à livrer au forgeron, un lieu caché et un bûcheron à retrouver. Ensuite, l'épreuve du rang D t'envoie affronter L'Assoupi."
+    },
+    {
       "titre": "Gondebaud ouvre sa forge",
       "texte": "Les monstres de la forêt laissent du butin. Apporte-le avec tes minerais à l'enclume de la grande rue : ton arme et ta tenue ont trois améliorations, et changent d'aspect à chaque fois. Gondebaud apprend aussi le métier de forgeron."
     },
@@ -103,16 +107,16 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.19.0.jar",
-      "sha256": "ee503a0eaf10e2606801dddffd1acf4ef493331339a5e1555a145bd57b51c8a5",
-      "taille": 23706126
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.20.0.jar",
+      "sha256": "72fd8cb0473d3627e127a5edaed97e06efc20cd21f484962c5f1022d94ce3d27",
+      "taille": 24066674
     }
   ],
   "monde": {
     "nom": "Royaume de Valdoria",
-    "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/royaume-43507df5.zip",
-    "sha256": "43507df57b2fbc36aac5e7e42fb43ab9e143fb44c48f801d0411b72fbfd97af4",
-    "taille": 4611282
+    "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/royaume-5533598a.zip",
+    "sha256": "5533598a59b80f2c721b18fbb088c514d095de266de761694d86c47fa2ccfb9e",
+    "taille": 4611802
   },
   "launcher": {
     "version": "0.1.3",
