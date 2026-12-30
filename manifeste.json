@@ -8,8 +8,8 @@
   },
   "nouvelles": [
     {
-      "titre": "Launcher 0.1.1",
-      "texte": "Le launcher explique mieux comment lancer Valdoria : il faut choisir l'édition Java dans le launcher officiel."
+      "titre": "Launcher 0.1.2",
+      "texte": "Minecraft démarre maintenant en français à la première installation."
     },
     {
       "titre": "Premier essai du launcher",
@@ -25,9 +25,9 @@
     }
   ],
   "launcher": {
-    "version": "0.1.1",
-    "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/Valdoria-0.1.1.exe",
-    "sha256": "b1c7fed299ab61947f6897690af99e547dd408914fc057e305518d021cb71210",
-    "taille": 8148992
+    "version": "0.1.2",
+    "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/Valdoria-0.1.2.exe",
+    "sha256": "856f3da63258b6871050cc4e34b6a26277b916ec45de96fda10033336a87d961",
+    "taille": 8149504
   }
 }
