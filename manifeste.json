@@ -8,6 +8,10 @@
   },
   "nouvelles": [
     {
+      "titre": "Les cinq armes de départ",
+      "texte": "Lame d'écuyer, Branche d'apprenti, Arc de pisteur, Croc de ruelle et Cloche de novice. Tu les trouves dans l'onglet Combat du mode créatif."
+    },
+    {
       "titre": "Le HUD de Valdoria",
       "texte": "La vie, la nourriture et la barre d'objets ont leur propre style. Les jauges s'effacent quand tu n'en as pas besoin."
     },
@@ -23,9 +27,9 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.2.0.jar",
-      "sha256": "2bb713093263fb95d00fa8c02bc35cd42f841612182ee6911513e35cb0b704f9",
-      "taille": 349736
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.3.0.jar",
+      "sha256": "78420df335a34922f485c11e159cce412ab8664fc822a9ba3c32db59f94c46f0",
+      "taille": 403867
     }
   ],
   "launcher": {
