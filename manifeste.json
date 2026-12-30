@@ -8,6 +8,10 @@
   },
   "nouvelles": [
     {
+      "titre": "Bûcheron et herboriste",
+      "texte": "Près du relais de la forêt, prends la hache oubliée ou le panier et sa serpe pour apprendre un nouveau métier. Un seul métier de récolte à la fois, mais tu gardes tes niveaux si tu changes. Isaure rachète le bois et les plantes."
+    },
+    {
       "titre": "La forêt cache des secrets",
       "texte": "Six coffres oubliés t'attendent, bien cachés. Certains sont gardés par une énigme, et chacun contient un indice pour le suivant. Trouve les six pour gagner un trésor."
     },
@@ -115,16 +119,16 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.22.0.jar",
-      "sha256": "72036c64a4d8e49b5ced2458c7b7f36dfacb7e0b15a785d23b98b3d096778fff",
-      "taille": 24612028
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.23.0.jar",
+      "sha256": "8ca32c494505c4392e1f774d04c55ed8a6e972ca4e3bb78b2075cbf075d1e4da",
+      "taille": 24873768
     }
   ],
   "monde": {
     "nom": "Royaume de Valdoria",
-    "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/royaume-92ba7832.zip",
-    "sha256": "92ba7832d3870b7bbb38c76188691d8013ee4b62f52a3cde2d0c3f38715ae31a",
-    "taille": 4615538
+    "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/royaume-25e5e79e.zip",
+    "sha256": "25e5e79eafbcb0fdde81ce12240e4e07867b9e2b12a252cd743bb36dd722b8ed",
+    "taille": 4615973
   },
   "launcher": {
     "version": "0.1.3",
