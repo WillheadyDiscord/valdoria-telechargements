@@ -8,6 +8,10 @@
   },
   "nouvelles": [
     {
+      "titre": "Rejoins une classe chez son mentor",
+      "texte": "Parle à l'un des cinq mentors de la ville pour rejoindre son ordre et recevoir ton arme. Tu peux changer quand tu veux : ton ancien mentor garde ton équipement jusqu'à ton retour."
+    },
+    {
       "titre": "Une seule map pour tous",
       "texte": "Le launcher installe et met à jour le monde « Royaume de Valdoria ». Tu gardes ta race, ta classe, tes quêtes et tes objets, et tu repars de l'entrée de la ville. Ce que tu construis toi-même est remplacé à chaque nouvelle map."
     },
@@ -21,7 +25,7 @@
     },
     {
       "titre": "Les compétences des classes",
-      "texte": "Deux compétences par classe, avec du mana. Tape /classe chevalier, mage, archer, voleur ou pretre pour recevoir ton arme, puis utilise les touches R et C."
+      "texte": "Deux compétences par classe, avec du mana. Reçois ton arme chez un mentor, puis utilise les touches R et C."
     },
     {
       "titre": "Les armes de la forêt",
@@ -63,9 +67,9 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.10.0.jar",
-      "sha256": "7bf02c6fea880c7b2f53ed8bdfffe31bae7de5a2abdcb502699da535cfbb6a01",
-      "taille": 9160918
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.11.0.jar",
+      "sha256": "208c7113366f160ad0b66daf84da19d81b20a28dbf4bc55daaa06c66b400bcc8",
+      "taille": 9182863
     }
   ],
   "monde": {
