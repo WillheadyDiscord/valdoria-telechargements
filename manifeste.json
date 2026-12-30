@@ -8,6 +8,10 @@
   },
   "nouvelles": [
     {
+      "titre": "La carte de voyage",
+      "texte": "Appuie sur M pour ouvrir la carte de Valdoria et partir en forêt ou revenir en ville. La forêt et la ville arrivent avec le monde « Royaume de Valdoria 2 »."
+    },
+    {
       "titre": "Les compétences des classes",
       "texte": "Deux compétences par classe, avec du mana. Tape /classe chevalier, mage, archer, voleur ou pretre pour recevoir ton arme, puis utilise les touches R et C."
     },
@@ -51,9 +55,9 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.8.0.jar",
-      "sha256": "649787dc2e81ba9c0d2d5fbf3710f02cd06498849b8bd5a44278926e9691daea",
-      "taille": 5407528
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.9.0.jar",
+      "sha256": "7f83206c5365aad02d8a5bbfa0fb74683b39478c60c4300728a468179b30d3bd",
+      "taille": 7080761
     }
   ],
   "launcher": {
