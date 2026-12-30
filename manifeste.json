@@ -8,6 +8,10 @@
   },
   "nouvelles": [
     {
+      "titre": "Choisis ta race",
+      "texte": "Humain, elfe, nain ou homme-bête : le choix s'ouvre à ton arrivée dans le jeu. Seule l'apparence change. Pour changer plus tard, tape par exemple /race elfe."
+    },
+    {
       "titre": "Un HUD plus travaillé",
       "texte": "Moulures dorées, cases en bois sombre, médaillons et écu à rameaux : le HUD fait peau neuve."
     },
@@ -31,9 +35,9 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.4.0.jar",
-      "sha256": "58ee28525b62756f575c736ef4c8ef7730f09737a50fce9aad304e4cacf8a228",
-      "taille": 901058
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.5.0.jar",
+      "sha256": "170fa9a9869bb962e780d64dcfb058b1bbd3d119bf18514ebb7840386da44eb5",
+      "taille": 949031
     }
   ],
   "launcher": {
