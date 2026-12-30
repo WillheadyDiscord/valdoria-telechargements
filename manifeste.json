@@ -8,6 +8,10 @@
   },
   "nouvelles": [
     {
+      "titre": "Launcher 0.1.1",
+      "texte": "Le launcher explique mieux comment lancer Valdoria : il faut choisir l'édition Java dans le launcher officiel."
+    },
+    {
       "titre": "Premier essai du launcher",
       "texte": "Cette version sert à vérifier l'installation et les mises à jour. Le royaume n'est pas encore ouvert."
     }
@@ -21,9 +25,9 @@
     }
   ],
   "launcher": {
-    "version": "0.1.0",
-    "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/Valdoria-0.1.0.exe",
-    "sha256": "637fd8cca79ca9388e861c5ec810da95368c3328a38bc2d4f44db55e445d2899",
+    "version": "0.1.1",
+    "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/Valdoria-0.1.1.exe",
+    "sha256": "b1c7fed299ab61947f6897690af99e547dd408914fc057e305518d021cb71210",
     "taille": 8148992
   }
 }
