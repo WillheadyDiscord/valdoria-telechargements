@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "minecraft": "26.4.1",
+  "fabric": "0.20.1",
+  "serveur": {
+    "nom": "Valdoria",
+    "adresse": ""
+  },
+  "nouvelles": [
+    {
+      "titre": "Premier essai du launcher",
+      "texte": "Cette version sert à vérifier l'installation et les mises à jour. Le royaume n'est pas encore ouvert."
+    }
+  ],
+  "fichiers": [
+    {
+      "chemin": "mods/valdoria.jar",
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.1.0.jar",
+      "sha256": "f66559a3defbec9b3cb57e2727e993e56bb5581af6f0b59e3013abb4030df64d",
+      "taille": 17518
+    }
+  ],
+  "launcher": {
+    "version": "0.1.0",
+    "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/Valdoria-0.1.0.exe",
+    "sha256": "637fd8cca79ca9388e861c5ec810da95368c3328a38bc2d4f44db55e445d2899",
+    "taille": 8148992
+  }
+}
