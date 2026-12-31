@@ -8,6 +8,10 @@
   },
   "nouvelles": [
     {
+      "titre": "Le journal de l'aventurier",
+      "texte": "Appuie sur J pour ouvrir ton livre. Il se remplit tout seul : monstres vaincus, lieux découverts, quêtes, métiers et rang. Ce que tu n'as pas encore trouvé reste secret."
+    },
+    {
       "titre": "Bûcheron et herboriste",
       "texte": "Près du relais de la forêt, prends la hache oubliée ou le panier et sa serpe pour apprendre un nouveau métier. Un seul métier de récolte à la fois, mais tu gardes tes niveaux si tu changes. Isaure rachète le bois et les plantes."
     },
@@ -119,9 +123,9 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.23.0.jar",
-      "sha256": "8ca32c494505c4392e1f774d04c55ed8a6e972ca4e3bb78b2075cbf075d1e4da",
-      "taille": 24873768
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.24.0.jar",
+      "sha256": "cfe58c1ad372fd2786561d6f731b68b206d748cf4444f771742200243169a850",
+      "taille": 29030991
     }
   ],
   "monde": {
