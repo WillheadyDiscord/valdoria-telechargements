@@ -8,6 +8,12 @@
   },
   "nouvelles": [
     {
+      "titre": "Le musée du royaume",
+      "texte": "Un grand musée ouvre derrière la porte nord de la ville. Ses salles se remplissent avec tes aventures : statue pour chaque bête vaincue, aquarium pour tes poissons, vitrines, tableaux et objets rares. Tout ce que tu as déjà fait t'y attend sous un drap. Une salle complète vaut une décoration pour ton domaine, et tu peux visiter la collection des autres.",
+      "version": "0.59.0",
+      "date": "2026-12-31T14:36:18Z"
+    },
+    {
       "titre": "Des armes gravées",
       "texte": "À la forge, le nouvel onglet « Graver » pose un signe lumineux sur ton arme : braise, givre, orage, sève, écho ou reflet. Chacun a son pouvoir et ses effets en combat. Une arme n'en porte qu'un, sur trois niveaux, avec le butin de la forêt puis des marais. Les gravures dorment pendant les duels.",
       "version": "0.58.0",
@@ -401,16 +407,16 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.58.0.jar",
-      "sha256": "20e899a756a2ad318650783a65c6ec4ae4451b39535a5bedef00746dbda1babe",
-      "taille": 84069352
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.59.0.jar",
+      "sha256": "b564c291d880b9aa01929255d178595a48231894dce913774fb78ae9e49a2c83",
+      "taille": 85674118
     }
   ],
   "monde": {
     "nom": "Royaume de Valdoria",
-    "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/royaume-2dce8a88.zip",
-    "sha256": "2dce8a881212a37ce8fbd02b9c74228e35623319796317cde15a48fc24b40824",
-    "taille": 6465768
+    "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/royaume-f87f1767.zip",
+    "sha256": "f87f1767c927d8dfb0874479ee35a95ec63cc8256652875d66b3887221489f18",
+    "taille": 6490283
   },
   "launcher": {
     "version": "0.2.0",
