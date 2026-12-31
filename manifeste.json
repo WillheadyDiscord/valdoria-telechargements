@@ -8,6 +8,12 @@
   },
   "nouvelles": [
     {
+      "titre": "Une maison qui sert vraiment",
+      "texte": "Accroche chez toi la tête des boss que tu as vaincus, même avant aujourd'hui. Au menuisier, un grand coffre à trois tiroirs et des jardinières où tes plantes poussent même jeu fermé. Clic droit sur le grand portail de ton domaine : choisis qui entre, invite tes amis et confie-leur tes clés.",
+      "version": "0.66.0",
+      "date": "2026-12-31T18:47:33Z"
+    },
+    {
       "titre": "Les montagnes s'éveillent",
       "texte": "Le village des côtes a maintenant ses habitants, et la guilde a du travail pour eux : quatre quêtes de rang C, puis une épreuve pour atteindre le rang B. Gondebaud reforge ta tenue avec le butin des montagnes, une par classe. Et cinq nouvelles musiques accompagnent le village, le col, le glacier et le Roi-Glacier.",
       "version": "0.65.0",
@@ -449,9 +455,9 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.65.0.jar",
-      "sha256": "4fe60788e95e748dd32a8dd8babe1b7dfc19accd508c69476f383455eb083de6",
-      "taille": 58210385
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.66.0.jar",
+      "sha256": "bc77eaf1bd4ea28e4204e7de49a531e8cb139fc6d043dd02f63553a3d555d41b",
+      "taille": 58656031
     },
     {
       "chemin": "mods/valdoria-musiques.jar",
