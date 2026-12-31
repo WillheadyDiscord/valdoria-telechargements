@@ -8,6 +8,12 @@
   },
   "nouvelles": [
     {
+      "titre": "Des lettres et un facteur",
+      "texte": "Firmin, le facteur, ouvre son bureau près de la fontaine. Écris à un ami de ton monde et glisse jusqu'à trois objets dans l'enveloppe : la lettre l'attend, même s'il n'est pas connecté. Quand du courrier arrive pour toi, une petite enveloppe s'affiche à l'écran. Une première lettre t'attend déjà.",
+      "version": "0.56.0",
+      "date": "2026-12-31T14:18:32Z"
+    },
+    {
       "titre": "Boss de monde",
       "texte": "Deux bêtes géantes apparaissent à tour de rôle, annoncées à tout le royaume : Rougefeuille, le phénix d'automne, dans la forêt, et le Porte-Clocher dans les marais. Elles restent un quart d'heure et n'attaquent que si tu les frappes. Venez à deux : seul, c'est très dur. Chacune a son trésor.",
       "version": "0.55.0",
@@ -383,16 +389,16 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.55.0.jar",
-      "sha256": "73881e842186be93df07b821f0ba191fe4f7fee51e637bddb337384c33f7f45f",
-      "taille": 81201460
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.56.0.jar",
+      "sha256": "e59c56da760ba3922ad0a8db4d04d956118e5aa01d3e0d3400307b683359ce74",
+      "taille": 83151019
     }
   ],
   "monde": {
     "nom": "Royaume de Valdoria",
-    "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/royaume-98e4c842.zip",
-    "sha256": "98e4c842cb5214cecde903be662d702ab68f7bd6850de352a1a8554d45448a18",
-    "taille": 6465052
+    "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/royaume-97111a44.zip",
+    "sha256": "97111a4404ce77c97f867cc521f19277d2f1c901a7b6b50f3f1327fb17944967",
+    "taille": 6465401
   },
   "launcher": {
     "version": "0.2.0",
