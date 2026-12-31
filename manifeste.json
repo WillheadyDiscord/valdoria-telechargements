@@ -8,6 +8,12 @@
   },
   "nouvelles": [
     {
+      "titre": "Ta légende s'écrit toute seule",
+      "texte": "Un livre bleu raconte maintenant ton aventure, à ta place : ton arrivée, ton premier boss, tes rangs, tes duels, et tes morts les moins glorieuses. À plusieurs, chacun a sa version, et le livre retient qui a relevé qui. Ce que tu as déjà accompli y est repris. Il s'ouvre par la languette à la plume, dans ton journal (touche J).",
+      "version": "0.73.0",
+      "date": "2026-12-31T20:46:47Z"
+    },
+    {
       "titre": "Un nouveau combat animé",
       "texte": "Chaque classe a maintenant ses propres gestes. Clique plusieurs fois pour enchaîner les coups : le dernier est le plus fort. Clic droit pour parer, Alt gauche pour esquiver ; rien n'est obligatoire, mais le bon moment t'évite le coup et réveille certains talents. Le mage et le prêtre frappent à distance, et l'archer tend vraiment son arc (il esquive, mais ne pare pas). Le combat se voit de dos : si tu préfères la première personne, change « Combat vu de dos » dans les options.",
       "version": "0.72.0",
@@ -491,9 +497,9 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.72.0.jar",
-      "sha256": "0f9051fe76b8c5d68ccc94cbd4be9ae94673c9ec56961ae4ea5eefd8f4d5b6e7",
-      "taille": 69133312
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.73.0.jar",
+      "sha256": "73ea0f301ff419e4de1ba49f89e94ae2d8899d2a97a1983ca425e37c8bfc5771",
+      "taille": 72214168
     },
     {
       "chemin": "mods/valdoria-musiques.jar",
