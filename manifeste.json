@@ -8,6 +8,12 @@
   },
   "nouvelles": [
     {
+      "titre": "Le théâtre des Ficelles",
+      "texte": "Un théâtre de marionnettes a ouvert au pied du château. Sur scène : vos propres exploits, tirés de votre livre de légende, avec votre race, votre tenue et vos compagnons sculptés dans le bois. Le rideau se lève deux fois par demi-heure, et Colombe, la marionnettiste, joue aussi la pièce que vous lui demandez. Il y a des bancs pour tout le monde, et les habitants viennent regarder.",
+      "version": "0.88.0",
+      "date": "2026-12-31T22:57:30Z"
+    },
+    {
       "titre": "Griffes et Couronnes, le jeu de cartes",
       "texte": "À la taverne de Dorgan, Honoré, Sigrune et Félicien ont sorti les cartes. Parle à l'un d'eux : il t'offre ton premier paquet. Les autres cartes se trouvent en battant les monstres et les boss, et la troisième du même monstre devient dorée. Compose ton paquet de huit cartes, bats les habitants pour quelques pièces, ou défie un ami présent à la taverne : personne ne perd ses cartes. Ton album s'ouvre à la table, ou par le dernier signet du journal (touche J).",
       "version": "0.87.0",
@@ -575,9 +581,9 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.87.0.jar",
-      "sha256": "947ae77161139058a80619abed4dc74697899737b7622d515cb908fd1c2c7431",
-      "taille": 89772563
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.88.0.jar",
+      "sha256": "6f3bdce67cc71503b888bbdd4644285e31058afee45e85324e65ddf288f14020",
+      "taille": 94246980
     },
     {
       "chemin": "mods/valdoria-musiques.jar",
@@ -588,9 +594,9 @@
   ],
   "monde": {
     "nom": "Royaume de Valdoria",
-    "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/royaume-1212e60d.zip",
-    "sha256": "1212e60db3928277953932c6c1a57cbae4af464dc4bca31957a0bc326ba7115f",
-    "taille": 8780774
+    "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/royaume-9c63f1b9.zip",
+    "sha256": "9c63f1b9c95e3cccb82fb955bcc8dfc505aad467c67b3ceceb00293ce71caa89",
+    "taille": 8783488
   },
   "launcher": {
     "version": "0.2.0",
