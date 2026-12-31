@@ -8,6 +8,12 @@
   },
   "nouvelles": [
     {
+      "titre": "Les montagnes s'éveillent",
+      "texte": "Le village des côtes a maintenant ses habitants, et la guilde a du travail pour eux : quatre quêtes de rang C, puis une épreuve pour atteindre le rang B. Gondebaud reforge ta tenue avec le butin des montagnes, une par classe. Et cinq nouvelles musiques accompagnent le village, le col, le glacier et le Roi-Glacier.",
+      "version": "0.65.0",
+      "date": "2026-12-31T18:45:08Z"
+    },
+    {
       "titre": "Un jeu plus léger",
       "texte": "Les images prennent moins de place, sans rien perdre, et les musiques sont dans un fichier à part. Tes prochaines mises à jour se téléchargent plus vite.",
       "version": "0.64.1",
@@ -443,22 +449,22 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.64.1.jar",
-      "sha256": "f8186f674695463136eac022defaca3568fd0ac5bdeac869f7c457589a4a9fea",
-      "taille": 57396943
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.65.0.jar",
+      "sha256": "4fe60788e95e748dd32a8dd8babe1b7dfc19accd508c69476f383455eb083de6",
+      "taille": 58210385
     },
     {
       "chemin": "mods/valdoria-musiques.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/musiques-f20dd58b.jar",
-      "sha256": "f20dd58b22eb6be424c0bf45e21d869803fe4c9f54f3102c6880de6355f7bf86",
-      "taille": 22572471
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/musiques-05b6afc9.jar",
+      "sha256": "05b6afc910c3523799e409b0dfabd5cf025a45ee03455dd3508aac95e5033958",
+      "taille": 27805983
     }
   ],
   "monde": {
     "nom": "Royaume de Valdoria",
-    "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/royaume-2cbba16d.zip",
-    "sha256": "2cbba16d7975a4dec2a55db7139f96ed4495082e4bc6be2e5793c5cab9269aed",
-    "taille": 8777699
+    "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/royaume-25b30e22.zip",
+    "sha256": "25b30e226c3e4fa9141b841bb114a2b7423e659396ee6b7b4cb3ed35877172ba",
+    "taille": 8778156
   },
   "launcher": {
     "version": "0.2.0",
