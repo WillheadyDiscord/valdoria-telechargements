@@ -8,6 +8,12 @@
   },
   "nouvelles": [
     {
+      "titre": "Fonde ta confrérie",
+      "texte": "Appuie sur H, onglet « Confrérie » : choisis un nom, compose ton blason et invite tes amis. Le blason s'affiche sous votre nom, et vous partagez un coffre de 54 places, à ouvrir en ville ou dans un domaine.",
+      "version": "0.48.0",
+      "date": "2026-12-31T13:23:50Z"
+    },
+    {
       "titre": "Des menus aux couleurs de Valdoria",
       "texte": "L'accueil, le chargement, la pause, les options, l'inventaire et l'écran de défaite ont été entièrement redessinés. Dans l'inventaire, passe la souris sur un objet pour le regarder de près. Toutes les touches se règlent dans les options.",
       "version": "0.47.0",
@@ -335,9 +341,9 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.47.0.jar",
-      "sha256": "da07ae78608a595f673377b9d41cadb93ef580777fbcac57f7dd1e8e3816b4e2",
-      "taille": 65186528
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.48.0.jar",
+      "sha256": "1f11502467129f4d69cdad8130e29ee6017aad75c11db1236b9f88ca390961d1",
+      "taille": 68317907
     }
   ],
   "monde": {
