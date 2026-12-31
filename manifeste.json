@@ -8,6 +8,12 @@
   },
   "nouvelles": [
     {
+      "titre": "Les défis de confrérie",
+      "texte": "Chaque lundi, un nouveau défi attend toutes les confréries : chasser des monstres, récolter, pêcher, vaincre des boss, fabriquer… Chaque membre fait avancer la barre commune. Réussissez-le ensemble avant dimanche soir, et chacun de ceux qui ont aidé prend sa part du trésor : des pièces, des poussières d'étoile et un objet au moins rare. Un classement compare les confréries, et la première à réussir porte une couronne toute la semaine suivante. Tout est dans la page Confrérie (touche H), bouton « Défi ».",
+      "version": "0.84.0",
+      "date": "2026-12-31T22:14:48Z"
+    },
+    {
       "titre": "Ton compagnon grandit",
       "texte": "Le compagnon qui te suit gagne de l'expérience en même temps que toi, sur dix niveaux. Au niveau 3, il apprend un tour : le renard flaire les coffres cachés et déterre parfois quelques pièces, le follet vole vers ce que ton métier peut récolter, et la gargouille te montre un instant les monstres à travers les murs. Aux niveaux 5 et 10, il change d'allure. Son niveau s'affiche dans la page des compagnons (touche B). Tout le monde commence au niveau 1.",
       "version": "0.83.0",
@@ -557,9 +563,9 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.83.0.jar",
-      "sha256": "6364d9942d8379aa0dc17b12b4c50351cb32d6959768e19fd9c726c5ef82753d",
-      "taille": 82511948
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.84.0.jar",
+      "sha256": "1375162fa17d7c2dff6b6aff14d80ae35016fd27612ddefbb047c7db52a55f97",
+      "taille": 82540757
     },
     {
       "chemin": "mods/valdoria-musiques.jar",
