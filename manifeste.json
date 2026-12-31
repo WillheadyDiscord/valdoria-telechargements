@@ -8,6 +8,10 @@
   },
   "nouvelles": [
     {
+      "titre": "Trois compagnons à trouver",
+      "texte": "Un renard et un follet vivent en forêt, une petite gargouille veille en ville. Trouve-les, puis fais un clic droit : ils te suivront partout. Appuie sur B pour en appeler un et lui donner un nom."
+    },
+    {
       "titre": "Le journal de l'aventurier",
       "texte": "Appuie sur J pour ouvrir ton livre. Il se remplit tout seul : monstres vaincus, lieux découverts, quêtes, métiers et rang. Ce que tu n'as pas encore trouvé reste secret."
     },
@@ -123,9 +127,9 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.24.0.jar",
-      "sha256": "cfe58c1ad372fd2786561d6f731b68b206d748cf4444f771742200243169a850",
-      "taille": 29030991
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.25.0.jar",
+      "sha256": "071684fb73bdea45f322c7a12e458325be0eea4b4923436b63c13ee90df21c3e",
+      "taille": 31284427
     }
   ],
   "monde": {
