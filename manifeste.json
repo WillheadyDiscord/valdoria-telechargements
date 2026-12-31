@@ -8,6 +8,10 @@
   },
   "nouvelles": [
     {
+      "titre": "Choisis tes touches",
+      "texte": "Menu Échap, bouton « Touches de Valdoria » : carte, journal et bestiaire, montures, compétences, tout se change, même avec un bouton de souris. Et sur un clavier AZERTY, la carte s'ouvre enfin avec M."
+    },
+    {
       "titre": "La forge des marais",
       "texte": "Le butin des marais sert enfin. À l'enclume de Gondebaud, ouvre l'onglet « Forge des marais » : ton arme et ta tenue y prennent une nouvelle allure et plus de force, sans perdre leurs améliorations. Cinq armes et cinq tenues complètes, une par classe."
     },
@@ -171,9 +175,9 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.36.0.jar",
-      "sha256": "1b33a9283df11238d5f4875b0111e84812d83dc946ae4dc3db3bbed054deb0c1",
-      "taille": 44455713
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.37.0.jar",
+      "sha256": "27f10906d15edc1f15992037fb1a55fb8686e0c0f4b52847c5f8dce061644b72",
+      "taille": 44459331
     }
   ],
   "monde": {
