@@ -8,6 +8,12 @@
   },
   "nouvelles": [
     {
+      "titre": "Des objets rares à gagner",
+      "texte": "Chaque boss vaincu te donne maintenant un objet de ta classe, et deux à ta première victoire du jour contre lui. Commun, rare, épique ou légendaire : plus il est rare, plus il porte de bonus, et une légendaire donne en plus un pouvoir à ta classe. La malchance ne dure jamais : une épique arrive au plus tard au dixième objet d'une région, une légendaire au quarantième. À la forge, l'onglet Butin fond ce qui ne te sert pas pour changer un bonus. Les armes de boss que tu as déjà sont devenues rares, avec tout ce que la forge leur a donné.",
+      "version": "0.71.0",
+      "date": "2026-12-31T20:20:54Z"
+    },
+    {
       "titre": "Niveaux et arbres de talents",
       "texte": "Quêtes, boss et monstres te donnent de l'expérience, avec un niveau pour chaque classe. Chaque niveau offre un point à placer dans ton arbre : tu commences avec une seule compétence, les autres s'apprennent, jusqu'à un grand serment à choisir au rang C. Tes exploits passés comptent déjà : ouvre ton journal et place tes points. En groupe, vous pouvez relever un ami tombé. Et attention aux pièges de la Vieille Monnaie.",
       "version": "0.70.0",
@@ -479,9 +485,9 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.70.0.jar",
-      "sha256": "dccd230e09a47b035fa7b0221b1eee8b8ed317fb1d6aefe463ac2b7c08fe57ea",
-      "taille": 69021128
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.71.0.jar",
+      "sha256": "6d9db1260c463a1b998e87729fd0b41f8f295c1808f10ca83a3557873a152cc3",
+      "taille": 69057416
     },
     {
       "chemin": "mods/valdoria-musiques.jar",
