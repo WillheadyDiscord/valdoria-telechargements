@@ -8,6 +8,12 @@
   },
   "nouvelles": [
     {
+      "titre": "Un nouveau combat animé",
+      "texte": "Chaque classe a maintenant ses propres gestes. Clique plusieurs fois pour enchaîner les coups : le dernier est le plus fort. Clic droit pour parer, Alt gauche pour esquiver ; rien n'est obligatoire, mais le bon moment t'évite le coup et réveille certains talents. Le mage et le prêtre frappent à distance, et l'archer tend vraiment son arc (il esquive, mais ne pare pas). Le combat se voit de dos : si tu préfères la première personne, change « Combat vu de dos » dans les options.",
+      "version": "0.72.0",
+      "date": "2026-12-31T20:37:25Z"
+    },
+    {
       "titre": "Des objets rares à gagner",
       "texte": "Chaque boss vaincu te donne maintenant un objet de ta classe, et deux à ta première victoire du jour contre lui. Commun, rare, épique ou légendaire : plus il est rare, plus il porte de bonus, et une légendaire donne en plus un pouvoir à ta classe. La malchance ne dure jamais : une épique arrive au plus tard au dixième objet d'une région, une légendaire au quarantième. À la forge, l'onglet Butin fond ce qui ne te sert pas pour changer un bonus. Les armes de boss que tu as déjà sont devenues rares, avec tout ce que la forge leur a donné.",
       "version": "0.71.0",
@@ -485,9 +491,9 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.71.0.jar",
-      "sha256": "6d9db1260c463a1b998e87729fd0b41f8f295c1808f10ca83a3557873a152cc3",
-      "taille": 69057416
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.72.0.jar",
+      "sha256": "0f9051fe76b8c5d68ccc94cbd4be9ae94673c9ec56961ae4ea5eefd8f4d5b6e7",
+      "taille": 69133312
     },
     {
       "chemin": "mods/valdoria-musiques.jar",
