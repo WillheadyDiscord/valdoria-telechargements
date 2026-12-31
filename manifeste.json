@@ -8,6 +8,12 @@
   },
   "nouvelles": [
     {
+      "titre": "La garde-robe",
+      "texte": "Change de look sans toucher à ton armure : elle garde tous ses bonus. Ouvre la garde-robe par le cintre de ton journal ou de ton inventaire, essaie tout devant le miroir, puis porte une tenue entière ou pièce par pièce. L'habit de cour s'achète, le renard se gagne aux jeux de la fête, le capitaine à la pêche. Les tenues de ta classe s'y rangent dès que tu portes leurs quatre pièces ensemble. Sept couleurs à débloquer. Trois autres tenues attendent, encore dans l'ombre.",
+      "version": "0.74.0",
+      "date": "2026-12-31T20:51:38Z"
+    },
+    {
       "titre": "Ta légende s'écrit toute seule",
       "texte": "Un livre bleu raconte maintenant ton aventure, à ta place : ton arrivée, ton premier boss, tes rangs, tes duels, et tes morts les moins glorieuses. À plusieurs, chacun a sa version, et le livre retient qui a relevé qui. Ce que tu as déjà accompli y est repris. Il s'ouvre par la languette à la plume, dans ton journal (touche J).",
       "version": "0.73.0",
@@ -497,9 +503,9 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.73.0.jar",
-      "sha256": "73ea0f301ff419e4de1ba49f89e94ae2d8899d2a97a1983ca425e37c8bfc5771",
-      "taille": 72214168
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.74.0.jar",
+      "sha256": "0261faeed2a50b841610f633e08d19f8b9ff34049a4f47079266cfa4e6b79b6a",
+      "taille": 72924582
     },
     {
       "chemin": "mods/valdoria-musiques.jar",
