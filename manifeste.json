@@ -8,6 +8,12 @@
   },
   "nouvelles": [
     {
+      "titre": "Ton compagnon grandit",
+      "texte": "Le compagnon qui te suit gagne de l'expérience en même temps que toi, sur dix niveaux. Au niveau 3, il apprend un tour : le renard flaire les coffres cachés et déterre parfois quelques pièces, le follet vole vers ce que ton métier peut récolter, et la gargouille te montre un instant les monstres à travers les murs. Aux niveaux 5 et 10, il change d'allure. Son niveau s'affiche dans la page des compagnons (touche B). Tout le monde commence au niveau 1.",
+      "version": "0.83.0",
+      "date": "2026-12-31T22:09:20Z"
+    },
+    {
       "titre": "Le Puits sans fond",
       "texte": "À côté du temple, une nacelle descend dans un puits dont personne n'a vu le fond. Cinq mondes, dix monstres et des salles qui changent à chaque descente. Tous les cinq étages, choisis : remonter avec ton butin, ou continuer. Si tu tombes, la moitié de ce que tu as gagné en bas y reste, jamais ton équipement. Des bénédictions, trois titres, trois tenues, une relique et un mur pour graver ton nom.",
       "version": "0.82.0",
@@ -551,9 +557,9 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.82.0.jar",
-      "sha256": "77d52bb5542e56a82683e69d68ae0664be29bfb8eff113df19e2484ed0643dee",
-      "taille": 82378691
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.83.0.jar",
+      "sha256": "6364d9942d8379aa0dc17b12b4c50351cb32d6959768e19fd9c726c5ef82753d",
+      "taille": 82511948
     },
     {
       "chemin": "mods/valdoria-musiques.jar",
