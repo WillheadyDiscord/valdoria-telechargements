@@ -8,6 +8,12 @@
   },
   "nouvelles": [
     {
+      "titre": "La prime du jour",
+      "texte": "Chaque jour, un monstre recherché a son affiche devant la guilde. Prends l'avis, suis ses traces dans la forêt ou les marais, bats-le et touche la prime. À plusieurs, chacun est payé. Huit bêtes à connaître, un tableau de chasse dans le journal et trois nouveaux titres.",
+      "version": "0.61.0",
+      "date": "2026-12-31T14:44:47Z"
+    },
+    {
       "titre": "Les jeux de la foire",
       "texte": "Pendant la fête du royaume, trois forains ouvrent leurs stands dans la grande avenue, à gauche du château : tir à l'arc, lancer de haches et course en sac, seul ou contre tes amis. Des médailles, des pièces de bronze et cinq titres à gagner. Tu peux rejouer autant que tu veux, chaque jeu paie ta meilleure médaille de la fête.",
       "version": "0.60.0",
@@ -413,9 +419,9 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.60.0.jar",
-      "sha256": "2334d42c7ee400838c494589d747864ff15e3fdbe3516a9171deeac80b7baa10",
-      "taille": 85855039
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.61.0.jar",
+      "sha256": "3d2635cbb32832591107b02d05b8b9ed343deae0386bacd33c339df5ae84b847",
+      "taille": 87930984
     }
   ],
   "monde": {
