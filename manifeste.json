@@ -8,6 +8,10 @@
   },
   "nouvelles": [
     {
+      "titre": "Chasseur et menuisier",
+      "texte": "Un couteau attend un chasseur en forêt : lièvre-fougère, sanglier moussu et, avec de la chance, cerf argenté. En ville, Odeline ouvre son atelier au bord de la place du départ. Fabrique dix meubles et installe-les dans ton domaine. Gaspard cuisine aussi le gibier."
+    },
+    {
       "titre": "En selle !",
       "texte": "Trois montures à trouver : un destrier à vendre devant la taverne, un grand cerf craintif en forêt, et un grand loup qui n'attend que les vainqueurs de L'Assoupi. Appuie sur G pour siffler la tienne et galoper."
     },
@@ -143,16 +147,16 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.29.0.jar",
-      "sha256": "7d426dc6ba73ce92c7575c9eda0ef6b24a7ef480cf2cbae8d6be92f283d8a08d",
-      "taille": 39538252
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.30.0.jar",
+      "sha256": "64ee17d423a79f967f75b114f6b3f02727f70c8ad095ed2d639ad1e919e58446",
+      "taille": 40362778
     }
   ],
   "monde": {
     "nom": "Royaume de Valdoria",
-    "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/royaume-90a7e8ff.zip",
-    "sha256": "90a7e8ffa539b36767eaa77c58b883d97de534c20a3deaa3d13feff36de48336",
-    "taille": 4614000
+    "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/royaume-0482376f.zip",
+    "sha256": "0482376ff68627e61c9c0e7c757de6848340d06deb8cc6933d68ad284e2fe3eb",
+    "taille": 4616820
   },
   "launcher": {
     "version": "0.1.3",
