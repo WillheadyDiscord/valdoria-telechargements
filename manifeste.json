@@ -8,6 +8,10 @@
   },
   "nouvelles": [
     {
+      "titre": "La guilde ouvre les quêtes des marais",
+      "texte": "Au rang D, quatre quêtes t'attendent au tableau : de fausses lanternes à chasser, des perles pour le Grand Fanal, un chemin à rallumer et un cartographe à retrouver. Trois réussies, et l'épreuve du rang C t'envoie face à la Mère-des-Brumes."
+    },
+    {
       "titre": "Le comptoir des aventuriers",
       "texte": "Près de la fontaine, Philibert ouvre son comptoir. Confie-lui un objet, choisis ton prix : un autre joueur du même monde peut l'acheter, et tes pièces t'attendent chez lui, même si tu étais parti."
     },
@@ -187,16 +191,16 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.40.0.jar",
-      "sha256": "62beb14559988f4e44f0e2090d7f60a45a59118e4fea24bdb842a0068f2d80b4",
-      "taille": 49906103
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.41.0.jar",
+      "sha256": "9579a24e176af6a699c7ec59e989e45c51fde9c1c46da6c66a10866f90495fc7",
+      "taille": 50337796
     }
   ],
   "monde": {
     "nom": "Royaume de Valdoria",
-    "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/royaume-fa22fb75.zip",
-    "sha256": "fa22fb755771eace564f44b87a5f7901335f4810feb7fb8ed99d4782ed00b138",
-    "taille": 6447170
+    "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/royaume-773078c6.zip",
+    "sha256": "773078c6de2428edbc5751cf15fd115f56e74cb2bcce373d25b4ad0baf882f09",
+    "taille": 6447550
   },
   "launcher": {
     "version": "0.1.3",
