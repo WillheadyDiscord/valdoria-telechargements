@@ -8,6 +8,10 @@
   },
   "nouvelles": [
     {
+      "titre": "Les marais brumeux",
+      "texte": "Une nouvelle région sur la carte (touche M), pensée pour les aventuriers équipés à la forge. Un village sur pilotis, une brume qui recule devant la lumière, quatre monstres, et quelque chose de bien plus gros au bout des lanternes. Une arme par classe à y gagner."
+    },
+    {
       "titre": "Une maison, puis un manoir",
       "texte": "Dans ton domaine, clique sur le panneau pour faire bâtir ta maison, puis ton manoir avec sa tour, contre des pièces d'argent. Le chantier s'élève sous tes yeux, tout est meublé, et ce que tu avais rangé dans la maison t'attend dans la cave du manoir."
     },
@@ -151,16 +155,16 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.31.0.jar",
-      "sha256": "745bd14c3c016cc01bccf0be46860ba9030298f59447788b8810c9070dcabb1f",
-      "taille": 40730732
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.32.0.jar",
+      "sha256": "e24a4746642eb49d152640568a5c475c6b6c913d7b21ca0b3105bba94963adfd",
+      "taille": 43309270
     }
   ],
   "monde": {
     "nom": "Royaume de Valdoria",
-    "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/royaume-0482376f.zip",
-    "sha256": "0482376ff68627e61c9c0e7c757de6848340d06deb8cc6933d68ad284e2fe3eb",
-    "taille": 4616820
+    "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/royaume-57ccd2de.zip",
+    "sha256": "57ccd2dee4beba1d8fddce33a51f1ea93fc152cae011a9c813049597f133b6f5",
+    "taille": 6446612
   },
   "launcher": {
     "version": "0.1.3",
