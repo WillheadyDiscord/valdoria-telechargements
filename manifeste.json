@@ -8,6 +8,12 @@
   },
   "nouvelles": [
     {
+      "titre": "Le Puits sans fond",
+      "texte": "À côté du temple, une nacelle descend dans un puits dont personne n'a vu le fond. Cinq mondes, dix monstres et des salles qui changent à chaque descente. Tous les cinq étages, choisis : remonter avec ton butin, ou continuer. Si tu tombes, la moitié de ce que tu as gagné en bas y reste, jamais ton équipement. Des bénédictions, trois titres, trois tenues, une relique et un mur pour graver ton nom.",
+      "version": "0.82.0",
+      "date": "2026-12-31T21:44:30Z"
+    },
+    {
       "titre": "Paladin ou Chevalier noir",
       "texte": "Au niveau 30, le chevalier choisit sa voie. Va voir Aliénor : elle t'envoie à l'arène, seul, contre ton propre reflet. Gagne, et tu reçois une nouvelle tenue et un grand pouvoir, qui se charge en te battant (touche Y). Le Paladin prend les coups de ses compagnons et rend tout d'un seul éclat. Le Chevalier noir brandit une lame géante qui se nourrit de sa vie et de celle des monstres. Tu peux gagner les deux voies et en changer quand tu veux. Les autres classes auront les leurs plus tard.",
       "version": "0.81.0",
@@ -545,9 +551,9 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.81.0.jar",
-      "sha256": "309b976d7f47a8f3a72d3d2306d3e6f91b891b1f162eb283ad7b8b72de9005f0",
-      "taille": 80718659
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.82.0.jar",
+      "sha256": "77d52bb5542e56a82683e69d68ae0664be29bfb8eff113df19e2484ed0643dee",
+      "taille": 82378691
     },
     {
       "chemin": "mods/valdoria-musiques.jar",
@@ -558,9 +564,9 @@
   ],
   "monde": {
     "nom": "Royaume de Valdoria",
-    "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/royaume-41692ece.zip",
-    "sha256": "41692ece5cd9f988d0e5e1d8da0fcbd8f9ddf4f922d3048714e4273ab6a107bc",
-    "taille": 8772668
+    "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/royaume-1212e60d.zip",
+    "sha256": "1212e60db3928277953932c6c1a57cbae4af464dc4bca31957a0bc326ba7115f",
+    "taille": 8780774
   },
   "launcher": {
     "version": "0.2.0",
