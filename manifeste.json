@@ -8,6 +8,12 @@
   },
   "nouvelles": [
     {
+      "titre": "Griffes et Couronnes, le jeu de cartes",
+      "texte": "À la taverne de Dorgan, Honoré, Sigrune et Félicien ont sorti les cartes. Parle à l'un d'eux : il t'offre ton premier paquet. Les autres cartes se trouvent en battant les monstres et les boss, et la troisième du même monstre devient dorée. Compose ton paquet de huit cartes, bats les habitants pour quelques pièces, ou défie un ami présent à la taverne : personne ne perd ses cartes. Ton album s'ouvre à la table, ou par le dernier signet du journal (touche J).",
+      "version": "0.87.0",
+      "date": "2026-12-31T22:51:55Z"
+    },
+    {
       "titre": "Les souvenirs dessinés",
       "texte": "Prends la pose, seul ou avec tes amis, et le jeu en fait une page enluminée. Dix poses, le cadrage de ton choix, un titre à toi. Tes pages restent dans un carnet, et tu peux en tirer des copies : à accrocher chez toi en trois tailles (accroupis-toi et clique sur le tableau pour l'agrandir), ou à envoyer à un ami par Firmin, le facteur. Pour commencer, clique sur le petit pinceau vert de l'inventaire.",
       "version": "0.86.0",
@@ -569,9 +575,9 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.86.0.jar",
-      "sha256": "2886ec046521236f31b00d4959e90cdd84c626876c3a45451d9879ec44c4d48b",
-      "taille": 84898520
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.87.0.jar",
+      "sha256": "947ae77161139058a80619abed4dc74697899737b7622d515cb908fd1c2c7431",
+      "taille": 89772563
     },
     {
       "chemin": "mods/valdoria-musiques.jar",
