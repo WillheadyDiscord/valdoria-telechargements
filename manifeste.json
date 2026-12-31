@@ -8,6 +8,12 @@
   },
   "nouvelles": [
     {
+      "titre": "Premier donjon : la Vieille Monnaie",
+      "texte": "Une coupole de cuivre est apparue à droite de la ville, sur la carte (touche M). Dessous, trois étages, des salles gardées, des énigmes, et trois boss de plus en plus durs, chacun avec sa musique. Compte près d'une demi-heure. Si tu tombes, tu repars du dernier feu allumé.",
+      "version": "0.62.0",
+      "date": "2026-12-31T15:30:53Z"
+    },
+    {
       "titre": "La prime du jour",
       "texte": "Chaque jour, un monstre recherché a son affiche devant la guilde. Prends l'avis, suis ses traces dans la forêt ou les marais, bats-le et touche la prime. À plusieurs, chacun est payé. Huit bêtes à connaître, un tableau de chasse dans le journal et trois nouveaux titres.",
       "version": "0.61.0",
@@ -419,16 +425,16 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.61.0.jar",
-      "sha256": "3d2635cbb32832591107b02d05b8b9ed343deae0386bacd33c339df5ae84b847",
-      "taille": 87930984
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.62.0.jar",
+      "sha256": "2d0fe0a31445c42aa2411a8d8a73bfcf214f725de7eb58cfce7a21e7f4878ba2",
+      "taille": 94941840
     }
   ],
   "monde": {
     "nom": "Royaume de Valdoria",
-    "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/royaume-f87f1767.zip",
-    "sha256": "f87f1767c927d8dfb0874479ee35a95ec63cc8256652875d66b3887221489f18",
-    "taille": 6490283
+    "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/royaume-badd7bcb.zip",
+    "sha256": "badd7bcb8fc99286e9eae1284e2d6ecd709874939d38b25ce86b4bcc19c8fe8b",
+    "taille": 7037766
   },
   "launcher": {
     "version": "0.2.0",
