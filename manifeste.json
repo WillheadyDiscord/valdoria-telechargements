@@ -8,6 +8,12 @@
   },
   "nouvelles": [
     {
+      "titre": "Valdoria parle français",
+      "texte": "Le jeu passe tout seul en français, même si ton Minecraft était en anglais. Tu peux toujours choisir une autre langue dans les options, onglet Jeu.",
+      "version": "0.50.0",
+      "date": "2026-12-31T13:29:17Z"
+    },
+    {
       "titre": "Des duels dans l'arène",
       "texte": "L'arène de la ville ouvre ses portes, au sud. Appuie sur N pour défier un joueur de ton monde, ou parle à Brunehaut. Seules tes armes et tes compétences comptent, et tu ne perds rien : ta vie, tes effets et ton sac reviennent comme avant. Un classement garde le nom des meilleurs.",
       "version": "0.49.0",
@@ -347,9 +353,9 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.49.0.jar",
-      "sha256": "c823a514de3654cfb2664500083dc0a192999620808caacbd8f1c3179d65ead7",
-      "taille": 68772874
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.50.0.jar",
+      "sha256": "f65d17324271a64150a87657457ee4f32e8c63dde0a03c711ec7501334199daa",
+      "taille": 68774796
     }
   ],
   "monde": {
