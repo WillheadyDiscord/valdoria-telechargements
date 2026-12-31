@@ -8,6 +8,12 @@
   },
   "nouvelles": [
     {
+      "titre": "Les souvenirs dessinés",
+      "texte": "Prends la pose, seul ou avec tes amis, et le jeu en fait une page enluminée. Dix poses, le cadrage de ton choix, un titre à toi. Tes pages restent dans un carnet, et tu peux en tirer des copies : à accrocher chez toi en trois tailles (accroupis-toi et clique sur le tableau pour l'agrandir), ou à envoyer à un ami par Firmin, le facteur. Pour commencer, clique sur le petit pinceau vert de l'inventaire.",
+      "version": "0.86.0",
+      "date": "2026-12-31T22:45:27Z"
+    },
+    {
       "titre": "Les défis de confrérie",
       "texte": "Chaque lundi, un nouveau défi attend toutes les confréries : chasser des monstres, récolter, pêcher, vaincre des boss, fabriquer… Chaque membre fait avancer la barre commune. Réussissez-le ensemble avant dimanche soir, et chacun de ceux qui ont aidé prend sa part du trésor : des pièces, des poussières d'étoile et un objet au moins rare. Un classement compare les confréries, et la première à réussir porte une couronne toute la semaine suivante. Tout est dans la page Confrérie (touche H), bouton « Défi ».",
       "version": "0.84.0",
@@ -563,9 +569,9 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.84.0.jar",
-      "sha256": "1375162fa17d7c2dff6b6aff14d80ae35016fd27612ddefbb047c7db52a55f97",
-      "taille": 82540757
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.86.0.jar",
+      "sha256": "2886ec046521236f31b00d4959e90cdd84c626876c3a45451d9879ec44c4d48b",
+      "taille": 84898520
     },
     {
       "chemin": "mods/valdoria-musiques.jar",
