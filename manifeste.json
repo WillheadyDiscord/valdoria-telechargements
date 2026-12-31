@@ -8,6 +8,12 @@
   },
   "nouvelles": [
     {
+      "titre": "Les montagnes gelées",
+      "texte": "Le chapitre 3 s'ouvre sur la carte du royaume. Un village bâti dans les côtes d'une bête géante, un pont au-dessus du vide et une armée debout dans la glace. Quatre nouveaux monstres, puis le Roi-Glacier sur son trône : attire-le sous une stalactite pour briser sa cuirasse. Une arme à gagner pour chaque classe.",
+      "version": "0.63.0",
+      "date": "2026-12-31T15:37:13Z"
+    },
+    {
       "titre": "Premier donjon : la Vieille Monnaie",
       "texte": "Une coupole de cuivre est apparue à droite de la ville, sur la carte (touche M). Dessous, trois étages, des salles gardées, des énigmes, et trois boss de plus en plus durs, chacun avec sa musique. Compte près d'une demi-heure. Si tu tombes, tu repars du dernier feu allumé.",
       "version": "0.62.0",
@@ -425,16 +431,16 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.62.0.jar",
-      "sha256": "2d0fe0a31445c42aa2411a8d8a73bfcf214f725de7eb58cfce7a21e7f4878ba2",
-      "taille": 94941840
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.63.0.jar",
+      "sha256": "1c52f7a27c3d15375a2d5900fa53753ca38b79fd924be3f897470a2ed3325afc",
+      "taille": 97471123
     }
   ],
   "monde": {
     "nom": "Royaume de Valdoria",
-    "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/royaume-badd7bcb.zip",
-    "sha256": "badd7bcb8fc99286e9eae1284e2d6ecd709874939d38b25ce86b4bcc19c8fe8b",
-    "taille": 7037766
+    "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/royaume-0d3041e1.zip",
+    "sha256": "0d3041e1855e327b2386245ad65a166a56a788870b71b48440b79d08277a977f",
+    "taille": 8776487
   },
   "launcher": {
     "version": "0.2.0",
