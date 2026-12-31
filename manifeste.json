@@ -8,6 +8,12 @@
   },
   "nouvelles": [
     {
+      "titre": "Reprends ton souffle",
+      "texte": "En plein combat, 3 secondes sans prendre de coup suffisent pour que ta vie remonte doucement, un demi-cœur à la fois. Hors combat, elle remonte vite comme avant. Le mana, lui, revient un peu moins vite.",
+      "version": "0.51.0",
+      "date": "2026-12-31T13:30:47Z"
+    },
+    {
       "titre": "Valdoria parle français",
       "texte": "Le jeu passe tout seul en français, même si ton Minecraft était en anglais. Tu peux toujours choisir une autre langue dans les options, onglet Jeu.",
       "version": "0.50.0",
@@ -353,9 +359,9 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.50.0.jar",
-      "sha256": "f65d17324271a64150a87657457ee4f32e8c63dde0a03c711ec7501334199daa",
-      "taille": 68774796
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.51.0.jar",
+      "sha256": "b86ba04f69dd592285473ae367959f5386a35a549808689390b35990fa4305d3",
+      "taille": 68775114
     }
   ],
   "monde": {
