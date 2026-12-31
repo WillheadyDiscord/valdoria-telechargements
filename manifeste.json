@@ -8,6 +8,12 @@
   },
   "nouvelles": [
     {
+      "titre": "Les premiers pas",
+      "texte": "Un nouveau venu n'est plus lâché seul en ville. Bertin, le garde de la porte, l'accueille, puis tout s'enchaîne : la guilde, un mentor et sa première compétence sur un mannequin, la forêt, un premier métier, un premier loup et une première paie. Tu connais déjà la route ? Dis-le à Bertin. Si tu joues déjà, rien ne change pour toi.",
+      "version": "0.69.0",
+      "date": "2026-12-31T19:54:08Z"
+    },
+    {
       "titre": "Coffres et énigmes cachés",
       "texte": "Les marais et les montagnes ont leurs secrets : six cachettes par région, des énigmes à résoudre, une carte au trésor et un trésor au bout. Cherche d'abord la stèle de chaque région : elle parle à demi-mot.",
       "version": "0.68.0",
@@ -467,9 +473,9 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.68.0.jar",
-      "sha256": "76a728323e384618b1eb2533b29a06cef045662d149a6a1082868b6df77ac283",
-      "taille": 59379033
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.69.0.jar",
+      "sha256": "a3c179f09ace74a0f6d238a512de6015cc0caff8c57e8c4b4bf7e76d972f1cb6",
+      "taille": 59428093
     },
     {
       "chemin": "mods/valdoria-musiques.jar",
@@ -480,9 +486,9 @@
   ],
   "monde": {
     "nom": "Royaume de Valdoria",
-    "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/royaume-d41f9923.zip",
-    "sha256": "d41f9923cabc4a88505ee20a92ec5af62683f3f727186eb5b1a7cd8d686ce833",
-    "taille": 8792304
+    "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/royaume-334d0d87.zip",
+    "sha256": "334d0d87df8037cdb9e0b6a6b0ef1524914c466c49462f2bad862f043cbbe7a5",
+    "taille": 8781648
   },
   "launcher": {
     "version": "0.2.0",
