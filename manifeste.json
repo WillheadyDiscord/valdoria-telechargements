@@ -8,6 +8,10 @@
   },
   "nouvelles": [
     {
+      "titre": "Le comptoir des aventuriers",
+      "texte": "Près de la fontaine, Philibert ouvre son comptoir. Confie-lui un objet, choisis ton prix : un autre joueur du même monde peut l'acheter, et tes pièces t'attendent chez lui, même si tu étais parti."
+    },
+    {
       "titre": "Les marais ont leur musique",
       "texte": "Le village sur pilotis, la tourbière et l'arbre des sorcières ont chacun la leur. Et ce qui dort au bout des lanternes a maintenant deux musiques de combat rien qu'à lui."
     },
@@ -183,16 +187,16 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.39.0.jar",
-      "sha256": "6fc6ecbaf94f4344af63dc5353459ecfcde65dfebf4f36d4a9966ebd0be062dd",
-      "taille": 49795356
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.40.0.jar",
+      "sha256": "62beb14559988f4e44f0e2090d7f60a45a59118e4fea24bdb842a0068f2d80b4",
+      "taille": 49906103
     }
   ],
   "monde": {
     "nom": "Royaume de Valdoria",
-    "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/royaume-14597aa0.zip",
-    "sha256": "14597aa0258d3a67714a3f43992a56f7deacd703dc19acd48dfdc7a5d74ec16c",
-    "taille": 6446960
+    "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/royaume-fa22fb75.zip",
+    "sha256": "fa22fb755771eace564f44b87a5f7901335f4810feb7fb8ed99d4782ed00b138",
+    "taille": 6447170
   },
   "launcher": {
     "version": "0.1.3",
