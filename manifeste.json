@@ -8,6 +8,12 @@
   },
   "nouvelles": [
     {
+      "titre": "Les reliques",
+      "texte": "Huit objets uniques, chacun avec son pouvoir : un cœur de bois qui te couvre d'écorce, des têtes d'hydre qui crachent dans ton dos, un compagnon qui devient géant. Les boss en laissent parfois une, et les mains qui récoltent longtemps auront peut-être la leur. À force de victoires, elle finit toujours par venir. Une seule flotte à ton épaule : tu la choisis à la page Reliques de ton journal (touche J), en ville ou chez toi. Tu peux aussi les exposer dans ta maison. L'une des huit reste introuvable pour l'instant.",
+      "version": "0.76.0",
+      "date": "2026-12-31T21:02:16Z"
+    },
+    {
       "titre": "La ville est attaquée !",
       "texte": "Une fois par heure de jeu, la cloche de la porte sonne et une horde arrive par la route du pont. Tu as deux minutes et demie pour te préparer, puis trois vagues et un chef. Bats-toi, répare les barricades, tire à la baliste, apporte les fioles. Si la porte tient, un coffre attend les défenseurs. Si elle cède, rien n'est cassé, mais les marchands ferment cinq minutes.",
       "version": "0.75.0",
@@ -509,9 +515,9 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.75.0.jar",
-      "sha256": "ac7104b82de41e664d5e3987e1aeefc5968774a05e46676e4ea2fdee569ee4d5",
-      "taille": 74982787
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.76.0.jar",
+      "sha256": "ec5628899df3e04c88427c5ee48dc4777d8a25878bc7a32e083c7702541a4ee3",
+      "taille": 75315378
     },
     {
       "chemin": "mods/valdoria-musiques.jar",
