@@ -8,6 +8,10 @@
   },
   "nouvelles": [
     {
+      "titre": "Le guide des métiers",
+      "texte": "Ton journal (touche J) a un guide des métiers : à quoi sert chacun, où commencer, où chercher. Des indices, pas des adresses. Devant un filon, un arbre ou une plante que tu ne sais pas prendre, J l'ouvre à la bonne page. Et la hache de bûcheron se tient enfin dans le bon sens."
+    },
+    {
       "titre": "Un seul menu pour tes bêtes",
       "texte": "Montures et compagnons sont réunis : appuie sur B, puis passe de l'un à l'autre avec les deux onglets du haut. G sert toujours à monter en selle."
     },
@@ -159,9 +163,9 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.34.0.jar",
-      "sha256": "f9f0f8a71601eb9bd827edf2a1c9cc460a16ac89efb8177f160014041cc49e61",
-      "taille": 43309921
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.35.0.jar",
+      "sha256": "da76e225ac734a6026843a11214da139bf343249464a46f2df9c21c18a18b96f",
+      "taille": 43819827
     }
   ],
   "monde": {
