@@ -8,6 +8,12 @@
   },
   "nouvelles": [
     {
+      "titre": "Les jeux de la foire",
+      "texte": "Pendant la fête du royaume, trois forains ouvrent leurs stands dans la grande avenue, à gauche du château : tir à l'arc, lancer de haches et course en sac, seul ou contre tes amis. Des médailles, des pièces de bronze et cinq titres à gagner. Tu peux rejouer autant que tu veux, chaque jeu paie ta meilleure médaille de la fête.",
+      "version": "0.60.0",
+      "date": "2026-12-31T14:39:43Z"
+    },
+    {
       "titre": "Le musée du royaume",
       "texte": "Un grand musée ouvre derrière la porte nord de la ville. Ses salles se remplissent avec tes aventures : statue pour chaque bête vaincue, aquarium pour tes poissons, vitrines, tableaux et objets rares. Tout ce que tu as déjà fait t'y attend sous un drap. Une salle complète vaut une décoration pour ton domaine, et tu peux visiter la collection des autres.",
       "version": "0.59.0",
@@ -407,9 +413,9 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.59.0.jar",
-      "sha256": "b564c291d880b9aa01929255d178595a48231894dce913774fb78ae9e49a2c83",
-      "taille": 85674118
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.60.0.jar",
+      "sha256": "2334d42c7ee400838c494589d747864ff15e3fdbe3516a9171deeac80b7baa10",
+      "taille": 85855039
     }
   ],
   "monde": {
