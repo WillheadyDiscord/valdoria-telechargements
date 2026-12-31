@@ -8,6 +8,12 @@
   },
   "nouvelles": [
     {
+      "titre": "Niveaux et arbres de talents",
+      "texte": "Quêtes, boss et monstres te donnent de l'expérience, avec un niveau pour chaque classe. Chaque niveau offre un point à placer dans ton arbre : tu commences avec une seule compétence, les autres s'apprennent, jusqu'à un grand serment à choisir au rang C. Tes exploits passés comptent déjà : ouvre ton journal et place tes points. En groupe, vous pouvez relever un ami tombé. Et attention aux pièges de la Vieille Monnaie.",
+      "version": "0.70.0",
+      "date": "2026-12-31T19:58:25Z"
+    },
+    {
       "titre": "Les premiers pas",
       "texte": "Un nouveau venu n'est plus lâché seul en ville. Bertin, le garde de la porte, l'accueille, puis tout s'enchaîne : la guilde, un mentor et sa première compétence sur un mannequin, la forêt, un premier métier, un premier loup et une première paie. Tu connais déjà la route ? Dis-le à Bertin. Si tu joues déjà, rien ne change pour toi.",
       "version": "0.69.0",
@@ -473,9 +479,9 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.69.0.jar",
-      "sha256": "a3c179f09ace74a0f6d238a512de6015cc0caff8c57e8c4b4bf7e76d972f1cb6",
-      "taille": 59428093
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.70.0.jar",
+      "sha256": "dccd230e09a47b035fa7b0221b1eee8b8ed317fb1d6aefe463ac2b7c08fe57ea",
+      "taille": 69021128
     },
     {
       "chemin": "mods/valdoria-musiques.jar",
