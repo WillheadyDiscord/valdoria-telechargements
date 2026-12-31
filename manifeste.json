@@ -8,6 +8,12 @@
   },
   "nouvelles": [
     {
+      "titre": "Coffres et énigmes cachés",
+      "texte": "Les marais et les montagnes ont leurs secrets : six cachettes par région, des énigmes à résoudre, une carte au trésor et un trésor au bout. Cherche d'abord la stèle de chaque région : elle parle à demi-mot.",
+      "version": "0.68.0",
+      "date": "2026-12-31T18:56:43Z"
+    },
+    {
       "titre": "Ils se souviennent de toi",
       "texte": "Huit habitants de la ville retiennent ce que tu fais pour eux. Parle-leur, aide-les, offre-leur ce qu'ils aiment : ils te racontent leur histoire, te font de meilleurs prix et finissent par te confier une quête secrète. Tes quêtes déjà faites comptent, et tes amis ont leurs pages dans le journal.",
       "version": "0.67.0",
@@ -461,9 +467,9 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.67.0.jar",
-      "sha256": "1789aff1d15f225b5d1382d164f91bc3fbb8a57c216b6e4b944231aabba68b95",
-      "taille": 58708258
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.68.0.jar",
+      "sha256": "76a728323e384618b1eb2533b29a06cef045662d149a6a1082868b6df77ac283",
+      "taille": 59379033
     },
     {
       "chemin": "mods/valdoria-musiques.jar",
@@ -474,9 +480,9 @@
   ],
   "monde": {
     "nom": "Royaume de Valdoria",
-    "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/royaume-25b30e22.zip",
-    "sha256": "25b30e226c3e4fa9141b841bb114a2b7423e659396ee6b7b4cb3ed35877172ba",
-    "taille": 8778156
+    "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/royaume-d41f9923.zip",
+    "sha256": "d41f9923cabc4a88505ee20a92ec5af62683f3f727186eb5b1a7cd8d686ce833",
+    "taille": 8792304
   },
   "launcher": {
     "version": "0.2.0",
