@@ -8,6 +8,10 @@
   },
   "nouvelles": [
     {
+      "titre": "Les boss se défendent",
+      "texte": "La vie ne remonte plus toute seule pendant un combat : elle revient 8 secondes après le dernier coup. Emporte des fioles et esquive ! L'Assoupi et la Mère-des-Brumes ont plus de vie, et rester loin ne met plus à l'abri. Les plats d'ambre et de veilleuse rendent un peu moins de mana."
+    },
+    {
       "titre": "Pars à l'aventure en groupe",
       "texte": "Appuie sur H pour inviter les joueurs de ton monde, jusqu'à cinq. Leur vie s'affiche à l'écran, vos quêtes avancent ensemble quand vous êtes proches, et vous ne pouvez plus vous blesser. Les soins du prêtre vont à son groupe."
     },
@@ -195,9 +199,9 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.42.0.jar",
-      "sha256": "e7d2d313ecd317162299ef33195c8200a7ffb54f471a84373e2b4bff97fb075c",
-      "taille": 52870970
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.43.0.jar",
+      "sha256": "2729092810331f2c237e13f2d83d7ef6c97a80971488f4d3897d1076af2c9313",
+      "taille": 52875163
     }
   ],
   "monde": {
