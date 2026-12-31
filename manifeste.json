@@ -8,6 +8,10 @@
   },
   "nouvelles": [
     {
+      "titre": "Ton domaine t'attend",
+      "texte": "Un coin de campagne rien qu'à toi, face au château, avec une cabane et un étang. Ouvre la carte avec M et choisis « Mon domaine ». Tu y construis ce que tu veux, et tes constructions restent à chaque mise à jour."
+    },
+    {
       "titre": "La ville fait la fête",
       "texte": "Le soir tombe et la ville s'anime : un marché de nuit avec des marchands de passage, puis la fête du royaume avec danse, musique et feux d'artifice. Une cloche te prévient. Pendant la fête, parle à Mirabelle pour tenter son défi."
     },
@@ -77,7 +81,7 @@
     },
     {
       "titre": "Une seule map pour tous",
-      "texte": "Le launcher installe et met à jour le monde « Royaume de Valdoria ». Tu gardes ta race, ta classe, tes quêtes et tes objets, et tu repars de l'entrée de la ville. Ce que tu construis toi-même est remplacé à chaque nouvelle map."
+      "texte": "Le launcher installe et met à jour le monde « Royaume de Valdoria ». Tu gardes ta race, ta classe, tes quêtes et tes objets, et tu repars de l'entrée de la ville. Ce que tu construis hors de ton domaine est remplacé à chaque nouvelle map."
     },
     {
       "titre": "La guilde ouvre ses portes",
@@ -131,9 +135,9 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.26.0.jar",
-      "sha256": "c9cc6baee2227f71b1be2a0f639bf4547f849f96d9a54a5a0ef68f01b63eeb60",
-      "taille": 33697737
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.27.0.jar",
+      "sha256": "18044cf3c36a5000cdb9724b04c85f2a5489d35f090a12ab1b704518865bd89a",
+      "taille": 35319724
     }
   ],
   "monde": {
