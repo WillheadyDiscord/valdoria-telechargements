@@ -8,6 +8,12 @@
   },
   "nouvelles": [
     {
+      "titre": "Une auberge vivante",
+      "texte": "La taverne de Dorgan est pleine tous les soirs. Loue une table : le repas est compris, et les clients viennent te raconter des rumeurs. Certaines mènent à un coffre caché. Tu peux aussi jouer aux dés contre trois habitués, avec les pièces du jeu. Et on peut enfin s'asseoir sur les chaises et les tabourets.",
+      "version": "0.53.0",
+      "date": "2026-12-31T13:36:26Z"
+    },
+    {
       "titre": "La pêche",
       "texte": "Neuf poissons nagent en ville, en forêt et dans les marais, et les plus rares se défendent. La pêche est ouverte à tous, sans changer de métier : une vieille dame prête une canne au bord de la rivière. Les prises se vendent, se cuisinent chez Gaspard et se notent dans le journal (touche J).",
       "version": "0.52.0",
@@ -365,16 +371,16 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.52.0.jar",
-      "sha256": "2821f358b508d06626bbaf0d907313d8c05d24e205da5554dc53ab40c2825af3",
-      "taille": 69468213
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.53.0.jar",
+      "sha256": "75b6b380fe3f0f2fbe50b1dbd3ba93e8f325c138462f4b804fa876b5a82ee1ab",
+      "taille": 74810957
     }
   ],
   "monde": {
     "nom": "Royaume de Valdoria",
-    "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/royaume-d30bdc41.zip",
-    "sha256": "d30bdc4199b9e75831e8298222f8a018c3950747d937253e40cddd42eee070fd",
-    "taille": 6463462
+    "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/royaume-98e4c842.zip",
+    "sha256": "98e4c842cb5214cecde903be662d702ab68f7bd6850de352a1a8554d45448a18",
+    "taille": 6465052
   },
   "launcher": {
     "version": "0.2.0",
