@@ -8,6 +8,10 @@
   },
   "nouvelles": [
     {
+      "titre": "La forge des marais",
+      "texte": "Le butin des marais sert enfin. À l'enclume de Gondebaud, ouvre l'onglet « Forge des marais » : ton arme et ta tenue y prennent une nouvelle allure et plus de force, sans perdre leurs améliorations. Cinq armes et cinq tenues complètes, une par classe."
+    },
+    {
       "titre": "G pour monter, B pour le menu",
       "texte": "La touche G ne sert plus qu'à monter sur ta monture ou à la renvoyer. Pour voir tes montures et tes compagnons, c'est B."
     },
@@ -167,9 +171,9 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.35.1.jar",
-      "sha256": "08f5a2ba3393b556d334db4942db0f4f6292b73069b09493084c339f09762fb4",
-      "taille": 43819836
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.36.0.jar",
+      "sha256": "1b33a9283df11238d5f4875b0111e84812d83dc946ae4dc3db3bbed054deb0c1",
+      "taille": 44455713
     }
   ],
   "monde": {
