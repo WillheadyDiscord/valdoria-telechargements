@@ -8,6 +8,12 @@
   },
   "nouvelles": [
     {
+      "titre": "Un jeu plus léger",
+      "texte": "Les images prennent moins de place, sans rien perdre, et les musiques sont dans un fichier à part. Tes prochaines mises à jour se téléchargent plus vite.",
+      "version": "0.64.1",
+      "date": "2026-12-31T17:52:42Z"
+    },
+    {
       "titre": "La seconde épée, dernier chapitre",
       "texte": "Le col est ouvert, et le roi t'attend au château. Retrouve la trace d'Edwige dans les montagnes gelées et découvre comment finit l'histoire. Il faut avoir terminé les chapitres de la forêt et des marais.",
       "version": "0.64.0",
@@ -437,9 +443,15 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.64.0.jar",
-      "sha256": "af585ad3c71fde26370c014e90b3678d1b371ebe8421854fc4e228a7ea021c53",
-      "taille": 97600659
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.64.1.jar",
+      "sha256": "f8186f674695463136eac022defaca3568fd0ac5bdeac869f7c457589a4a9fea",
+      "taille": 57396943
+    },
+    {
+      "chemin": "mods/valdoria-musiques.jar",
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/musiques-f20dd58b.jar",
+      "sha256": "f20dd58b22eb6be424c0bf45e21d869803fe4c9f54f3102c6880de6355f7bf86",
+      "taille": 22572471
     }
   ],
   "monde": {
