@@ -8,6 +8,12 @@
   },
   "nouvelles": [
     {
+      "titre": "Paladin ou Chevalier noir",
+      "texte": "Au niveau 30, le chevalier choisit sa voie. Va voir Aliénor : elle t'envoie à l'arène, seul, contre ton propre reflet. Gagne, et tu reçois une nouvelle tenue et un grand pouvoir, qui se charge en te battant (touche Y). Le Paladin prend les coups de ses compagnons et rend tout d'un seul éclat. Le Chevalier noir brandit une lame géante qui se nourrit de sa vie et de celle des monstres. Tu peux gagner les deux voies et en changer quand tu veux. Les autres classes auront les leurs plus tard.",
+      "version": "0.81.0",
+      "date": "2026-12-31T21:39:15Z"
+    },
+    {
       "titre": "Les monstres se vengent",
       "texte": "Un monstre qui te bat ne t'oublie plus. Il prend un nom, devient plus fort et revient un jour te narguer, ton arme plantée dans le dos. Chaque victoire lui ajoute un trait d'or. Prends ta revanche : des pièces, peut-être un objet rare, et l'arme reprise à accrocher chez toi, avec son nom gravé. Si un ami te relève à temps, le monstre n'a rien gagné.",
       "version": "0.80.0",
@@ -539,9 +545,9 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.80.0.jar",
-      "sha256": "59a6e22944e6a3480817cee81c3c00db423e2e1df6217a3eb5358bd989c0b9f4",
-      "taille": 80043958
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.81.0.jar",
+      "sha256": "309b976d7f47a8f3a72d3d2306d3e6f91b891b1f162eb283ad7b8b72de9005f0",
+      "taille": 80718659
     },
     {
       "chemin": "mods/valdoria-musiques.jar",
