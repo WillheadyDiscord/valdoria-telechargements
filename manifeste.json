@@ -8,6 +8,12 @@
   },
   "nouvelles": [
     {
+      "titre": "Les monstres se vengent",
+      "texte": "Un monstre qui te bat ne t'oublie plus. Il prend un nom, devient plus fort et revient un jour te narguer, ton arme plantée dans le dos. Chaque victoire lui ajoute un trait d'or. Prends ta revanche : des pièces, peut-être un objet rare, et l'arme reprise à accrocher chez toi, avec son nom gravé. Si un ami te relève à temps, le monstre n'a rien gagné.",
+      "version": "0.80.0",
+      "date": "2026-12-31T21:27:42Z"
+    },
+    {
       "titre": "Le royaume bâtit un phare",
       "texte": "Un chantier s'est ouvert sur la butte, de l'autre côté de la rivière. Tout le monde peut aider : bois, métal, repas, potions, et des pierres à porter si tu n'as pas de métier. Le phare monte sous tes yeux, en quatre étapes, et les habitants apportent un peu chaque jour. Chaque personne qui aide a son nom gravé en doré au pied de la tour, et le titre de Bâtisseur. Une fois allumé, il éclaire le ciel chaque nuit, et on peut monter tout en haut.",
       "version": "0.79.0",
@@ -533,9 +539,9 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.79.0.jar",
-      "sha256": "7c3f0a25d89807b6f51bbf73f0881ee94e8cd51bfadcbb4df10a7fed5985fecb",
-      "taille": 76370534
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.80.0.jar",
+      "sha256": "59a6e22944e6a3480817cee81c3c00db423e2e1df6217a3eb5358bd989c0b9f4",
+      "taille": 80043958
     },
     {
       "chemin": "mods/valdoria-musiques.jar",
