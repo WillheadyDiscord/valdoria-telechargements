@@ -8,6 +8,12 @@
   },
   "nouvelles": [
     {
+      "titre": "Deux voies pour chaque classe",
+      "texte": "Après le chevalier, les quatre autres classes ont leurs deux voies au niveau 30. Mage : Enlumineur et son dragon d'or, ou Occultiste et son œil géant. Archer : Frère des loups et sa meute, ou Œil-de-Lune et sa flèche énorme. Voleur : Bretteur, qui frappe à chaque esquive, ou Corbeau, qui devient une nuée. Prêtre : Oracle, qui remonte le temps et relève un ami à terre, ou Exorciste et son feu blanc. Chaque voie a sa tenue. Parle à ton mentor et gagne l'épreuve contre ton reflet. Le grand pouvoir se remplit en combat et part avec la touche Y.",
+      "version": "0.89.0",
+      "date": "2026-12-31T23:03:56Z"
+    },
+    {
       "titre": "Le théâtre des Ficelles",
       "texte": "Un théâtre de marionnettes a ouvert au pied du château. Sur scène : vos propres exploits, tirés de votre livre de légende, avec votre race, votre tenue et vos compagnons sculptés dans le bois. Le rideau se lève deux fois par demi-heure, et Colombe, la marionnettiste, joue aussi la pièce que vous lui demandez. Il y a des bancs pour tout le monde, et les habitants viennent regarder.",
       "version": "0.88.0",
@@ -581,15 +587,21 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.88.0.jar",
-      "sha256": "6f3bdce67cc71503b888bbdd4644285e31058afee45e85324e65ddf288f14020",
-      "taille": 94246980
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.89.0.jar",
+      "sha256": "2d4e6ea883916863f3df0caacf9e38911afcc7613a379c6dc896da94ae22e17b",
+      "taille": 52475758
     },
     {
       "chemin": "mods/valdoria-musiques.jar",
       "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/musiques-05b6afc9.jar",
       "sha256": "05b6afc910c3523799e409b0dfabd5cf025a45ee03455dd3508aac95e5033958",
       "taille": 27805983
+    },
+    {
+      "chemin": "mods/valdoria-images.jar",
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/images-266797b0.jar",
+      "sha256": "266797b0ed54a3c31446b19d6484987b9a472ace91eab3516871b92b79e49c3c",
+      "taille": 43010294
     }
   ],
   "monde": {
