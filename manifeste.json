@@ -8,6 +8,12 @@
   },
   "nouvelles": [
     {
+      "titre": "Des duels dans l'arène",
+      "texte": "L'arène de la ville ouvre ses portes, au sud. Appuie sur N pour défier un joueur de ton monde, ou parle à Brunehaut. Seules tes armes et tes compétences comptent, et tu ne perds rien : ta vie, tes effets et ton sac reviennent comme avant. Un classement garde le nom des meilleurs.",
+      "version": "0.49.0",
+      "date": "2026-12-31T13:26:10Z"
+    },
+    {
       "titre": "Fonde ta confrérie",
       "texte": "Appuie sur H, onglet « Confrérie » : choisis un nom, compose ton blason et invite tes amis. Le blason s'affiche sous votre nom, et vous partagez un coffre de 54 places, à ouvrir en ville ou dans un domaine.",
       "version": "0.48.0",
@@ -341,16 +347,16 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.48.0.jar",
-      "sha256": "1f11502467129f4d69cdad8130e29ee6017aad75c11db1236b9f88ca390961d1",
-      "taille": 68317907
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.49.0.jar",
+      "sha256": "c823a514de3654cfb2664500083dc0a192999620808caacbd8f1c3179d65ead7",
+      "taille": 68772874
     }
   ],
   "monde": {
     "nom": "Royaume de Valdoria",
-    "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/royaume-773078c6.zip",
-    "sha256": "773078c6de2428edbc5751cf15fd115f56e74cb2bcce373d25b4ad0baf882f09",
-    "taille": 6447550
+    "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/royaume-67cd9483.zip",
+    "sha256": "67cd948347cab82318c9ede7ac4c1aa225ab3a59397bba28185d8adb85dd0240",
+    "taille": 6461756
   },
   "launcher": {
     "version": "0.2.0",
