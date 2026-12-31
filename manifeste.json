@@ -8,6 +8,10 @@
   },
   "nouvelles": [
     {
+      "titre": "Les marais ont leur musique",
+      "texte": "Le village sur pilotis, la tourbière et l'arbre des sorcières ont chacun la leur. Et ce qui dort au bout des lanternes a maintenant deux musiques de combat rien qu'à lui."
+    },
+    {
       "titre": "Le village des marais s'anime",
       "texte": "Sept habitants t'attendent dans le village sur pilotis, du vieux passeur à l'ancienne sorcière. Parle à Renaud, le chevalier sans épée, avant d'aller défier ce qui dort au bout des lanternes. Pêcheurs, villageois et enfants se promènent aussi sur les pontons."
     },
@@ -179,9 +183,9 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.38.0.jar",
-      "sha256": "6a09f2aa0872697ce8829062a2e0ce9126527277b53d8c118e8e835968624759",
-      "taille": 44524537
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.39.0.jar",
+      "sha256": "6fc6ecbaf94f4344af63dc5353459ecfcde65dfebf4f36d4a9966ebd0be062dd",
+      "taille": 49795356
     }
   ],
   "monde": {
