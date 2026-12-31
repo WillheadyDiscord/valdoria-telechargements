@@ -8,6 +8,12 @@
   },
   "nouvelles": [
     {
+      "titre": "La seconde épée, dernier chapitre",
+      "texte": "Le col est ouvert, et le roi t'attend au château. Retrouve la trace d'Edwige dans les montagnes gelées et découvre comment finit l'histoire. Il faut avoir terminé les chapitres de la forêt et des marais.",
+      "version": "0.64.0",
+      "date": "2026-12-31T17:43:48Z"
+    },
+    {
       "titre": "Les montagnes gelées",
       "texte": "Le chapitre 3 s'ouvre sur la carte du royaume. Un village bâti dans les côtes d'une bête géante, un pont au-dessus du vide et une armée debout dans la glace. Quatre nouveaux monstres, puis le Roi-Glacier sur son trône : attire-le sous une stalactite pour briser sa cuirasse. Une arme à gagner pour chaque classe.",
       "version": "0.63.0",
@@ -431,16 +437,16 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.63.0.jar",
-      "sha256": "1c52f7a27c3d15375a2d5900fa53753ca38b79fd924be3f897470a2ed3325afc",
-      "taille": 97471123
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.64.0.jar",
+      "sha256": "af585ad3c71fde26370c014e90b3678d1b371ebe8421854fc4e228a7ea021c53",
+      "taille": 97600659
     }
   ],
   "monde": {
     "nom": "Royaume de Valdoria",
-    "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/royaume-0d3041e1.zip",
-    "sha256": "0d3041e1855e327b2386245ad65a166a56a788870b71b48440b79d08277a977f",
-    "taille": 8776487
+    "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/royaume-2cbba16d.zip",
+    "sha256": "2cbba16d7975a4dec2a55db7139f96ed4495082e4bc6be2e5793c5cab9269aed",
+    "taille": 8777699
   },
   "launcher": {
     "version": "0.2.0",
