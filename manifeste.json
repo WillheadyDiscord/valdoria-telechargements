@@ -8,6 +8,12 @@
   },
   "nouvelles": [
     {
+      "titre": "Ils se souviennent de toi",
+      "texte": "Huit habitants de la ville retiennent ce que tu fais pour eux. Parle-leur, aide-les, offre-leur ce qu'ils aiment : ils te racontent leur histoire, te font de meilleurs prix et finissent par te confier une quête secrète. Tes quêtes déjà faites comptent, et tes amis ont leurs pages dans le journal.",
+      "version": "0.67.0",
+      "date": "2026-12-31T18:50:00Z"
+    },
+    {
       "titre": "Une maison qui sert vraiment",
       "texte": "Accroche chez toi la tête des boss que tu as vaincus, même avant aujourd'hui. Au menuisier, un grand coffre à trois tiroirs et des jardinières où tes plantes poussent même jeu fermé. Clic droit sur le grand portail de ton domaine : choisis qui entre, invite tes amis et confie-leur tes clés.",
       "version": "0.66.0",
@@ -455,9 +461,9 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.66.0.jar",
-      "sha256": "bc77eaf1bd4ea28e4204e7de49a531e8cb139fc6d043dd02f63553a3d555d41b",
-      "taille": 58656031
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.67.0.jar",
+      "sha256": "1789aff1d15f225b5d1382d164f91bc3fbb8a57c216b6e4b944231aabba68b95",
+      "taille": 58708258
     },
     {
       "chemin": "mods/valdoria-musiques.jar",
