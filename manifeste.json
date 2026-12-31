@@ -8,6 +8,10 @@
   },
   "nouvelles": [
     {
+      "titre": "La ville fait la fête",
+      "texte": "Le soir tombe et la ville s'anime : un marché de nuit avec des marchands de passage, puis la fête du royaume avec danse, musique et feux d'artifice. Une cloche te prévient. Pendant la fête, parle à Mirabelle pour tenter son défi."
+    },
+    {
       "titre": "Trois compagnons à trouver",
       "texte": "Un renard et un follet vivent en forêt, une petite gargouille veille en ville. Trouve-les, puis fais un clic droit : ils te suivront partout. Appuie sur B pour en appeler un et lui donner un nom."
     },
@@ -127,9 +131,9 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.25.0.jar",
-      "sha256": "071684fb73bdea45f322c7a12e458325be0eea4b4923436b63c13ee90df21c3e",
-      "taille": 31284427
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.26.0.jar",
+      "sha256": "c9cc6baee2227f71b1be2a0f639bf4547f849f96d9a54a5a0ef68f01b63eeb60",
+      "taille": 33697737
     }
   ],
   "monde": {
