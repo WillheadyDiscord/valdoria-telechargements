@@ -8,6 +8,12 @@
   },
   "nouvelles": [
     {
+      "titre": "Boss de monde",
+      "texte": "Deux bêtes géantes apparaissent à tour de rôle, annoncées à tout le royaume : Rougefeuille, le phénix d'automne, dans la forêt, et le Porte-Clocher dans les marais. Elles restent un quart d'heure et n'attaquent que si tu les frappes. Venez à deux : seul, c'est très dur. Chacune a son trésor.",
+      "version": "0.55.0",
+      "date": "2026-12-31T14:06:15Z"
+    },
+    {
       "titre": "Des saisons en ville",
       "texte": "La ville suit maintenant la vraie date. En ce moment, c'est l'hiver : neige sur les toits, glaçons et flocons. Au printemps viendront les cerisiers en fleurs, en été les tournesols et les lucioles, en automne les feuilles mortes.",
       "version": "0.54.0",
@@ -377,9 +383,9 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.54.0.jar",
-      "sha256": "4518016a43dbfd0d6510b44038aa3fd8ebfc04e814730ce7459f1b1646ea1858",
-      "taille": 74858963
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.55.0.jar",
+      "sha256": "73881e842186be93df07b821f0ba191fe4f7fee51e637bddb337384c33f7f45f",
+      "taille": 81201460
     }
   ],
   "monde": {
