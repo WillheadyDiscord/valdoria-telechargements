@@ -8,6 +8,10 @@
   },
   "nouvelles": [
     {
+      "titre": "Une maison, puis un manoir",
+      "texte": "Dans ton domaine, clique sur le panneau pour faire bâtir ta maison, puis ton manoir avec sa tour, contre des pièces d'argent. Le chantier s'élève sous tes yeux, tout est meublé, et ce que tu avais rangé dans la maison t'attend dans la cave du manoir."
+    },
+    {
       "titre": "Chasseur et menuisier",
       "texte": "Un couteau attend un chasseur en forêt : lièvre-fougère, sanglier moussu et, avec de la chance, cerf argenté. En ville, Odeline ouvre son atelier au bord de la place du départ. Fabrique dix meubles et installe-les dans ton domaine. Gaspard cuisine aussi le gibier."
     },
@@ -147,9 +151,9 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.30.0.jar",
-      "sha256": "64ee17d423a79f967f75b114f6b3f02727f70c8ad095ed2d639ad1e919e58446",
-      "taille": 40362778
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.31.0.jar",
+      "sha256": "745bd14c3c016cc01bccf0be46860ba9030298f59447788b8810c9070dcabb1f",
+      "taille": 40730732
     }
   ],
   "monde": {
