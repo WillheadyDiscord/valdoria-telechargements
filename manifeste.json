@@ -8,6 +8,12 @@
   },
   "nouvelles": [
     {
+      "titre": "Des saisons en ville",
+      "texte": "La ville suit maintenant la vraie date. En ce moment, c'est l'hiver : neige sur les toits, glaçons et flocons. Au printemps viendront les cerisiers en fleurs, en été les tournesols et les lucioles, en automne les feuilles mortes.",
+      "version": "0.54.0",
+      "date": "2026-12-31T14:03:52Z"
+    },
+    {
       "titre": "Une auberge vivante",
       "texte": "La taverne de Dorgan est pleine tous les soirs. Loue une table : le repas est compris, et les clients viennent te raconter des rumeurs. Certaines mènent à un coffre caché. Tu peux aussi jouer aux dés contre trois habitués, avec les pièces du jeu. Et on peut enfin s'asseoir sur les chaises et les tabourets.",
       "version": "0.53.0",
@@ -371,9 +377,9 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.53.0.jar",
-      "sha256": "75b6b380fe3f0f2fbe50b1dbd3ba93e8f325c138462f4b804fa876b5a82ee1ab",
-      "taille": 74810957
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.54.0.jar",
+      "sha256": "4518016a43dbfd0d6510b44038aa3fd8ebfc04e814730ce7459f1b1646ea1858",
+      "taille": 74858963
     }
   ],
   "monde": {
