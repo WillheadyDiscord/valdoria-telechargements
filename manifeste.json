@@ -8,6 +8,12 @@
   },
   "nouvelles": [
     {
+      "titre": "Les courses de montures",
+      "texte": "Le Tour des Remparts est ouvert ! Va voir Capucine, au sud de la ville, près de l'arène : elle te prête même une monture. Saute les barrières, évite la boue, attrape les carottes dorées. Seul, tu cours contre le fantôme de ton record ; entre amis, le premier arrivé gagne. Trois médailles à décrocher, et un tableau des meilleurs temps. Attention : quand la ville est attaquée, la course s'arrête.",
+      "version": "0.77.0",
+      "date": "2026-12-31T21:07:00Z"
+    },
+    {
       "titre": "Les reliques",
       "texte": "Huit objets uniques, chacun avec son pouvoir : un cœur de bois qui te couvre d'écorce, des têtes d'hydre qui crachent dans ton dos, un compagnon qui devient géant. Les boss en laissent parfois une, et les mains qui récoltent longtemps auront peut-être la leur. À force de victoires, elle finit toujours par venir. Une seule flotte à ton épaule : tu la choisis à la page Reliques de ton journal (touche J), en ville ou chez toi. Tu peux aussi les exposer dans ta maison. L'une des huit reste introuvable pour l'instant.",
       "version": "0.76.0",
@@ -515,9 +521,9 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.76.0.jar",
-      "sha256": "ec5628899df3e04c88427c5ee48dc4777d8a25878bc7a32e083c7702541a4ee3",
-      "taille": 75315378
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.77.0.jar",
+      "sha256": "56c7053efc357c3902b3685a7c017a0d6db503f79161fe83b42ad150dc4fec47",
+      "taille": 75390328
     },
     {
       "chemin": "mods/valdoria-musiques.jar",
@@ -528,9 +534,9 @@
   ],
   "monde": {
     "nom": "Royaume de Valdoria",
-    "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/royaume-334d0d87.zip",
-    "sha256": "334d0d87df8037cdb9e0b6a6b0ef1524914c466c49462f2bad862f043cbbe7a5",
-    "taille": 8781648
+    "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/royaume-41692ece.zip",
+    "sha256": "41692ece5cd9f988d0e5e1d8da0fcbd8f9ddf4f922d3048714e4273ab6a107bc",
+    "taille": 8772668
   },
   "launcher": {
     "version": "0.2.0",
