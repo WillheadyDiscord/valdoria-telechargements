@@ -8,6 +8,10 @@
   },
   "nouvelles": [
     {
+      "titre": "Un seul menu pour tes bêtes",
+      "texte": "Montures et compagnons sont réunis : appuie sur B, puis passe de l'un à l'autre avec les deux onglets du haut. G sert toujours à monter en selle."
+    },
+    {
       "titre": "Les marais brumeux",
       "texte": "Une nouvelle région sur la carte (touche M), pensée pour les aventuriers équipés à la forge. Un village sur pilotis, une brume qui recule devant la lumière, quatre monstres, et quelque chose de bien plus gros au bout des lanternes. Une arme par classe à y gagner."
     },
@@ -155,9 +159,9 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.32.0.jar",
-      "sha256": "e24a4746642eb49d152640568a5c475c6b6c913d7b21ca0b3105bba94963adfd",
-      "taille": 43309270
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.34.0.jar",
+      "sha256": "f9f0f8a71601eb9bd827edf2a1c9cc460a16ac89efb8177f160014041cc49e61",
+      "taille": 43309921
     }
   ],
   "monde": {
