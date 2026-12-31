@@ -8,6 +8,12 @@
   },
   "nouvelles": [
     {
+      "titre": "La seconde épée",
+      "texte": "L'histoire du royaume commence. Deux épées pendent au-dessus du trône, et le roi Audemar est prêt à dire à qui est la seconde. Deux chapitres, dans la forêt puis dans les marais, à suivre à côté des quêtes de la guilde. Un losange bleu marque celui qui t'attend.",
+      "version": "0.57.0",
+      "date": "2026-12-31T14:27:33Z"
+    },
+    {
       "titre": "Des lettres et un facteur",
       "texte": "Firmin, le facteur, ouvre son bureau près de la fontaine. Écris à un ami de ton monde et glisse jusqu'à trois objets dans l'enveloppe : la lettre l'attend, même s'il n'est pas connecté. Quand du courrier arrive pour toi, une petite enveloppe s'affiche à l'écran. Une première lettre t'attend déjà.",
       "version": "0.56.0",
@@ -389,16 +395,16 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.56.0.jar",
-      "sha256": "e59c56da760ba3922ad0a8db4d04d956118e5aa01d3e0d3400307b683359ce74",
-      "taille": 83151019
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.57.0.jar",
+      "sha256": "0138eeeb4af9aab9abd389024badfa6b32f17d7160841be2dd08a480851117d0",
+      "taille": 83386948
     }
   ],
   "monde": {
     "nom": "Royaume de Valdoria",
-    "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/royaume-97111a44.zip",
-    "sha256": "97111a4404ce77c97f867cc521f19277d2f1c901a7b6b50f3f1327fb17944967",
-    "taille": 6465401
+    "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/royaume-2dce8a88.zip",
+    "sha256": "2dce8a881212a37ce8fbd02b9c74228e35623319796317cde15a48fc24b40824",
+    "taille": 6465768
   },
   "launcher": {
     "version": "0.2.0",
