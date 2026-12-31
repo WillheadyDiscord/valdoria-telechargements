@@ -8,6 +8,12 @@
   },
   "nouvelles": [
     {
+      "titre": "Une bourse pleine pour les testeurs",
+      "texte": "Tape /pieces 10 or dans le chat pour remplir ta bourse et tout essayer. La commande marche aussi avec argent et bronze, jusqu'à 1000 à la fois.",
+      "version": "0.45.0",
+      "date": "2026-12-31T12:51:22Z"
+    },
+    {
       "titre": "Une quatrième compétence par classe",
       "texte": "Au rang D de la guilde, la touche X ouvre une nouvelle compétence : Épée du royaume pour le chevalier, Étoile sombre pour le mage, Faucon de lumière pour l'archer, Marque fatale pour le voleur, Ailes gardiennes pour le prêtre.",
       "version": "0.44.0",
@@ -317,9 +323,9 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.44.0.jar",
-      "sha256": "38b1250f01b4e7a353b74c5daf48d7e871c64fba46215e9d65702db69e463904",
-      "taille": 53915898
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.45.0.jar",
+      "sha256": "a3e21546917daf98eefe6cd258c55c029f5279ad0c9dfee47812dbe2c23de0cc",
+      "taille": 53916861
     }
   ],
   "monde": {
