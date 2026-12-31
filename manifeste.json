@@ -8,6 +8,10 @@
   },
   "nouvelles": [
     {
+      "titre": "Le village des marais s'anime",
+      "texte": "Sept habitants t'attendent dans le village sur pilotis, du vieux passeur à l'ancienne sorcière. Parle à Renaud, le chevalier sans épée, avant d'aller défier ce qui dort au bout des lanternes. Pêcheurs, villageois et enfants se promènent aussi sur les pontons."
+    },
+    {
       "titre": "Choisis tes touches",
       "texte": "Menu Échap, bouton « Touches de Valdoria » : carte, journal et bestiaire, montures, compétences, tout se change, même avec un bouton de souris. Et sur un clavier AZERTY, la carte s'ouvre enfin avec M."
     },
@@ -175,16 +179,16 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.37.0.jar",
-      "sha256": "27f10906d15edc1f15992037fb1a55fb8686e0c0f4b52847c5f8dce061644b72",
-      "taille": 44459331
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.38.0.jar",
+      "sha256": "6a09f2aa0872697ce8829062a2e0ce9126527277b53d8c118e8e835968624759",
+      "taille": 44524537
     }
   ],
   "monde": {
     "nom": "Royaume de Valdoria",
-    "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/royaume-57ccd2de.zip",
-    "sha256": "57ccd2dee4beba1d8fddce33a51f1ea93fc152cae011a9c813049597f133b6f5",
-    "taille": 6446612
+    "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/royaume-14597aa0.zip",
+    "sha256": "14597aa0258d3a67714a3f43992a56f7deacd703dc19acd48dfdc7a5d74ec16c",
+    "taille": 6446960
   },
   "launcher": {
     "version": "0.1.3",
