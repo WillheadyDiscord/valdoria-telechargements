@@ -8,6 +8,12 @@
   },
   "nouvelles": [
     {
+      "titre": "Des menus aux couleurs de Valdoria",
+      "texte": "L'accueil, le chargement, la pause, les options, l'inventaire et l'écran de défaite ont été entièrement redessinés. Dans l'inventaire, passe la souris sur un objet pour le regarder de près. Toutes les touches se règlent dans les options.",
+      "version": "0.47.0",
+      "date": "2026-12-31T12:58:13Z"
+    },
+    {
       "titre": "Des titres à gagner",
       "texte": "Vingt-huit titres se gagnent en jouant : battre un gardien, explorer une région, monter en rang, maîtriser un métier. Choisis le tien dans le journal (touche J) : il s'écrit au-dessus de ton nom. En vue F5, tu le vois aussi.",
       "version": "0.46.0",
@@ -329,9 +335,9 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.46.0.jar",
-      "sha256": "cd604511a37da0df76661f2f20279b780a636d1a53d38160321600f458268d87",
-      "taille": 53948065
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.47.0.jar",
+      "sha256": "da07ae78608a595f673377b9d41cadb93ef580777fbcac57f7dd1e8e3816b4e2",
+      "taille": 65186528
     }
   ],
   "monde": {
