@@ -8,192 +8,304 @@
   },
   "nouvelles": [
     {
+      "titre": "Un launcher plus clair",
+      "texte": "L'accueil montre la dernière mise à jour. Toutes les autres sont dans l'onglet « Notes de version », avec leur numéro et leur heure de sortie.",
+      "version": "Launcher 0.2.0",
+      "date": "2026-12-31T12:47:21Z"
+    },
+    {
       "titre": "Les boss se défendent",
-      "texte": "La vie ne remonte plus toute seule pendant un combat : elle revient 8 secondes après le dernier coup. Emporte des fioles et esquive ! L'Assoupi et la Mère-des-Brumes ont plus de vie, et rester loin ne met plus à l'abri. Les plats d'ambre et de veilleuse rendent un peu moins de mana."
+      "texte": "La vie ne remonte plus toute seule pendant un combat : elle revient 8 secondes après le dernier coup. Emporte des fioles et esquive ! L'Assoupi et la Mère-des-Brumes ont plus de vie, et rester loin ne met plus à l'abri. Les plats d'ambre et de veilleuse rendent un peu moins de mana.",
+      "version": "0.43.0",
+      "date": "2026-12-31T12:43:07Z"
     },
     {
       "titre": "Pars à l'aventure en groupe",
-      "texte": "Appuie sur H pour inviter les joueurs de ton monde, jusqu'à cinq. Leur vie s'affiche à l'écran, vos quêtes avancent ensemble quand vous êtes proches, et vous ne pouvez plus vous blesser. Les soins du prêtre vont à son groupe."
+      "texte": "Appuie sur H pour inviter les joueurs de ton monde, jusqu'à cinq. Leur vie s'affiche à l'écran, vos quêtes avancent ensemble quand vous êtes proches, et vous ne pouvez plus vous blesser. Les soins du prêtre vont à son groupe.",
+      "version": "0.42.0",
+      "date": "2026-12-31T12:40:48Z"
     },
     {
       "titre": "La guilde ouvre les quêtes des marais",
-      "texte": "Au rang D, quatre quêtes t'attendent au tableau : de fausses lanternes à chasser, des perles pour le Grand Fanal, un chemin à rallumer et un cartographe à retrouver. Trois réussies, et l'épreuve du rang C t'envoie face à la Mère-des-Brumes."
+      "texte": "Au rang D, quatre quêtes t'attendent au tableau : de fausses lanternes à chasser, des perles pour le Grand Fanal, un chemin à rallumer et un cartographe à retrouver. Trois réussies, et l'épreuve du rang C t'envoie face à la Mère-des-Brumes.",
+      "version": "0.41.0",
+      "date": "2026-12-31T12:39:05Z"
     },
     {
       "titre": "Le comptoir des aventuriers",
-      "texte": "Près de la fontaine, Philibert ouvre son comptoir. Confie-lui un objet, choisis ton prix : un autre joueur du même monde peut l'acheter, et tes pièces t'attendent chez lui, même si tu étais parti."
+      "texte": "Près de la fontaine, Philibert ouvre son comptoir. Confie-lui un objet, choisis ton prix : un autre joueur du même monde peut l'acheter, et tes pièces t'attendent chez lui, même si tu étais parti.",
+      "version": "0.40.0",
+      "date": "2026-12-31T12:33:32Z"
     },
     {
       "titre": "Les marais ont leur musique",
-      "texte": "Le village sur pilotis, la tourbière et l'arbre des sorcières ont chacun la leur. Et ce qui dort au bout des lanternes a maintenant deux musiques de combat rien qu'à lui."
+      "texte": "Le village sur pilotis, la tourbière et l'arbre des sorcières ont chacun la leur. Et ce qui dort au bout des lanternes a maintenant deux musiques de combat rien qu'à lui.",
+      "version": "0.39.0",
+      "date": "2026-12-31T12:29:44Z"
     },
     {
       "titre": "Le village des marais s'anime",
-      "texte": "Sept habitants t'attendent dans le village sur pilotis, du vieux passeur à l'ancienne sorcière. Parle à Renaud, le chevalier sans épée, avant d'aller défier ce qui dort au bout des lanternes. Pêcheurs, villageois et enfants se promènent aussi sur les pontons."
+      "texte": "Sept habitants t'attendent dans le village sur pilotis, du vieux passeur à l'ancienne sorcière. Parle à Renaud, le chevalier sans épée, avant d'aller défier ce qui dort au bout des lanternes. Pêcheurs, villageois et enfants se promènent aussi sur les pontons.",
+      "version": "0.38.0",
+      "date": "2026-12-31T12:28:08Z"
     },
     {
       "titre": "Choisis tes touches",
-      "texte": "Menu Échap, bouton « Touches de Valdoria » : carte, journal et bestiaire, montures, compétences, tout se change, même avec un bouton de souris. Et sur un clavier AZERTY, la carte s'ouvre enfin avec M."
+      "texte": "Menu Échap, bouton « Touches de Valdoria » : carte, journal et bestiaire, montures, compétences, tout se change, même avec un bouton de souris. Et sur un clavier AZERTY, la carte s'ouvre enfin avec M.",
+      "version": "0.37.0",
+      "date": "2026-12-31T12:25:15Z"
     },
     {
       "titre": "La forge des marais",
-      "texte": "Le butin des marais sert enfin. À l'enclume de Gondebaud, ouvre l'onglet « Forge des marais » : ton arme et ta tenue y prennent une nouvelle allure et plus de force, sans perdre leurs améliorations. Cinq armes et cinq tenues complètes, une par classe."
+      "texte": "Le butin des marais sert enfin. À l'enclume de Gondebaud, ouvre l'onglet « Forge des marais » : ton arme et ta tenue y prennent une nouvelle allure et plus de force, sans perdre leurs améliorations. Cinq armes et cinq tenues complètes, une par classe.",
+      "version": "0.36.0",
+      "date": "2026-12-31T12:23:20Z"
     },
     {
       "titre": "G pour monter, B pour le menu",
-      "texte": "La touche G ne sert plus qu'à monter sur ta monture ou à la renvoyer. Pour voir tes montures et tes compagnons, c'est B."
+      "texte": "La touche G ne sert plus qu'à monter sur ta monture ou à la renvoyer. Pour voir tes montures et tes compagnons, c'est B.",
+      "version": "0.35.1",
+      "date": "2026-12-31T12:21:03Z"
     },
     {
       "titre": "Le guide des métiers",
-      "texte": "Ton journal (touche J) a un guide des métiers : à quoi sert chacun, où commencer, où chercher. Des indices, pas des adresses. Devant un filon, un arbre ou une plante que tu ne sais pas prendre, J l'ouvre à la bonne page. Et la hache de bûcheron se tient enfin dans le bon sens."
+      "texte": "Ton journal (touche J) a un guide des métiers : à quoi sert chacun, où commencer, où chercher. Des indices, pas des adresses. Devant un filon, un arbre ou une plante que tu ne sais pas prendre, J l'ouvre à la bonne page. Et la hache de bûcheron se tient enfin dans le bon sens.",
+      "version": "0.35.0",
+      "date": "2026-12-31T12:13:30Z"
     },
     {
       "titre": "Un seul menu pour tes bêtes",
-      "texte": "Montures et compagnons sont réunis : appuie sur B, puis passe de l'un à l'autre avec les deux onglets du haut. G sert toujours à monter en selle."
+      "texte": "Montures et compagnons sont réunis : appuie sur B, puis passe de l'un à l'autre avec les deux onglets du haut. G sert toujours à monter en selle.",
+      "version": "0.34.0",
+      "date": "2026-12-31T12:03:58Z"
     },
     {
       "titre": "Les marais brumeux",
-      "texte": "Une nouvelle région sur la carte (touche M), pensée pour les aventuriers équipés à la forge. Un village sur pilotis, une brume qui recule devant la lumière, quatre monstres, et quelque chose de bien plus gros au bout des lanternes. Une arme par classe à y gagner."
+      "texte": "Une nouvelle région sur la carte (touche M), pensée pour les aventuriers équipés à la forge. Un village sur pilotis, une brume qui recule devant la lumière, quatre monstres, et quelque chose de bien plus gros au bout des lanternes. Une arme par classe à y gagner.",
+      "version": "0.32.0",
+      "date": "2026-12-31T02:48:58Z"
     },
     {
       "titre": "Une maison, puis un manoir",
-      "texte": "Dans ton domaine, clique sur le panneau pour faire bâtir ta maison, puis ton manoir avec sa tour, contre des pièces d'argent. Le chantier s'élève sous tes yeux, tout est meublé, et ce que tu avais rangé dans la maison t'attend dans la cave du manoir."
+      "texte": "Dans ton domaine, clique sur le panneau pour faire bâtir ta maison, puis ton manoir avec sa tour, contre des pièces d'argent. Le chantier s'élève sous tes yeux, tout est meublé, et ce que tu avais rangé dans la maison t'attend dans la cave du manoir.",
+      "version": "0.31.0",
+      "date": "2026-12-31T02:08:42Z"
     },
     {
       "titre": "Chasseur et menuisier",
-      "texte": "Un couteau attend un chasseur en forêt : lièvre-fougère, sanglier moussu et, avec de la chance, cerf argenté. En ville, Odeline ouvre son atelier au bord de la place du départ. Fabrique dix meubles et installe-les dans ton domaine. Gaspard cuisine aussi le gibier."
+      "texte": "Un couteau attend un chasseur en forêt : lièvre-fougère, sanglier moussu et, avec de la chance, cerf argenté. En ville, Odeline ouvre son atelier au bord de la place du départ. Fabrique dix meubles et installe-les dans ton domaine. Gaspard cuisine aussi le gibier.",
+      "version": "0.30.0",
+      "date": "2026-12-31T02:04:18Z"
     },
     {
       "titre": "En selle !",
-      "texte": "Trois montures à trouver : un destrier à vendre devant la taverne, un grand cerf craintif en forêt, et un grand loup qui n'attend que les vainqueurs de L'Assoupi. Appuie sur G pour siffler la tienne et galoper."
+      "texte": "Trois montures à trouver : un destrier à vendre devant la taverne, un grand cerf craintif en forêt, et un grand loup qui n'attend que les vainqueurs de L'Assoupi. Appuie sur G pour siffler la tienne et galoper.",
+      "version": "0.29.0",
+      "date": "2026-12-31T02:01:15Z"
     },
     {
       "titre": "Alchimiste et cuisinier",
-      "texte": "Au pied de la tour des mages, Hermance distille des potions. Au fond de la taverne, Gaspard mijote des plats qui durent longtemps. Apporte-leur tes récoltes, ou apprends leur métier. Un seul métier d'atelier à la fois, mais tu gardes tes niveaux si tu changes."
+      "texte": "Au pied de la tour des mages, Hermance distille des potions. Au fond de la taverne, Gaspard mijote des plats qui durent longtemps. Apporte-leur tes récoltes, ou apprends leur métier. Un seul métier d'atelier à la fois, mais tu gardes tes niveaux si tu changes.",
+      "version": "0.28.0",
+      "date": "2026-12-31T01:50:26Z"
     },
     {
       "titre": "Ton domaine t'attend",
-      "texte": "Un coin de campagne rien qu'à toi, face au château, avec une cabane et un étang. Ouvre la carte avec M et choisis « Mon domaine ». Tu y construis ce que tu veux, et tes constructions restent à chaque mise à jour."
+      "texte": "Un coin de campagne rien qu'à toi, face au château, avec une cabane et un étang. Ouvre la carte avec M et choisis « Mon domaine ». Tu y construis ce que tu veux, et tes constructions restent à chaque mise à jour.",
+      "version": "0.27.0",
+      "date": "2026-12-31T01:03:15Z"
     },
     {
       "titre": "La ville fait la fête",
-      "texte": "Le soir tombe et la ville s'anime : un marché de nuit avec des marchands de passage, puis la fête du royaume avec danse, musique et feux d'artifice. Une cloche te prévient. Pendant la fête, parle à Mirabelle pour tenter son défi."
+      "texte": "Le soir tombe et la ville s'anime : un marché de nuit avec des marchands de passage, puis la fête du royaume avec danse, musique et feux d'artifice. Une cloche te prévient. Pendant la fête, parle à Mirabelle pour tenter son défi.",
+      "version": "0.26.0",
+      "date": "2026-12-31T00:39:13Z"
     },
     {
       "titre": "Trois compagnons à trouver",
-      "texte": "Un renard et un follet vivent en forêt, une petite gargouille veille en ville. Trouve-les, puis fais un clic droit : ils te suivront partout. Appuie sur B pour en appeler un et lui donner un nom."
+      "texte": "Un renard et un follet vivent en forêt, une petite gargouille veille en ville. Trouve-les, puis fais un clic droit : ils te suivront partout. Appuie sur B pour en appeler un et lui donner un nom.",
+      "version": "0.25.0",
+      "date": "2026-12-31T00:13:35Z"
     },
     {
       "titre": "Le journal de l'aventurier",
-      "texte": "Appuie sur J pour ouvrir ton livre. Il se remplit tout seul : monstres vaincus, lieux découverts, quêtes, métiers et rang. Ce que tu n'as pas encore trouvé reste secret."
+      "texte": "Appuie sur J pour ouvrir ton livre. Il se remplit tout seul : monstres vaincus, lieux découverts, quêtes, métiers et rang. Ce que tu n'as pas encore trouvé reste secret.",
+      "version": "0.24.0",
+      "date": "2026-12-31T00:04:49Z"
     },
     {
       "titre": "Bûcheron et herboriste",
-      "texte": "Près du relais de la forêt, prends la hache oubliée ou le panier et sa serpe pour apprendre un nouveau métier. Un seul métier de récolte à la fois, mais tu gardes tes niveaux si tu changes. Isaure rachète le bois et les plantes."
+      "texte": "Près du relais de la forêt, prends la hache oubliée ou le panier et sa serpe pour apprendre un nouveau métier. Un seul métier de récolte à la fois, mais tu gardes tes niveaux si tu changes. Isaure rachète le bois et les plantes.",
+      "version": "0.23.0",
+      "date": "2026-12-30T23:59:23Z"
     },
     {
       "titre": "La forêt cache des secrets",
-      "texte": "Six coffres oubliés t'attendent, bien cachés. Certains sont gardés par une énigme, et chacun contient un indice pour le suivant. Trouve les six pour gagner un trésor."
+      "texte": "Six coffres oubliés t'attendent, bien cachés. Certains sont gardés par une énigme, et chacun contient un indice pour le suivant. Trouve les six pour gagner un trésor.",
+      "version": "0.22.0",
+      "date": "2026-12-30T23:55:25Z"
     },
     {
       "titre": "La ville s'éveille",
-      "texte": "Passants, enfants, gardes en patrouille et chats sur les toits : la ville vit autour de toi. Le losange doré montre les personnages à qui tu peux parler."
+      "texte": "Passants, enfants, gardes en patrouille et chats sur les toits : la ville vit autour de toi. Le losange doré montre les personnages à qui tu peux parler.",
+      "version": "0.21.0",
+      "date": "2026-12-30T23:52:02Z"
     },
     {
       "titre": "Les quêtes de rang E",
-      "texte": "Quatre nouvelles quêtes au tableau de la guilde : une meute à chasser, du fer-mousse à livrer au forgeron, un lieu caché et un bûcheron à retrouver. Ensuite, l'épreuve du rang D t'envoie affronter L'Assoupi."
+      "texte": "Quatre nouvelles quêtes au tableau de la guilde : une meute à chasser, du fer-mousse à livrer au forgeron, un lieu caché et un bûcheron à retrouver. Ensuite, l'épreuve du rang D t'envoie affronter L'Assoupi.",
+      "version": "0.20.0",
+      "date": "2026-12-30T23:48:14Z"
     },
     {
       "titre": "Gondebaud ouvre sa forge",
-      "texte": "Les monstres de la forêt laissent du butin. Apporte-le avec tes minerais à l'enclume de la grande rue : ton arme et ta tenue ont trois améliorations, et changent d'aspect à chaque fois. Gondebaud apprend aussi le métier de forgeron."
+      "texte": "Les monstres de la forêt laissent du butin. Apporte-le avec tes minerais à l'enclume de la grande rue : ton arme et ta tenue ont trois améliorations, et changent d'aspect à chaque fois. Gondebaud apprend aussi le métier de forgeron.",
+      "version": "0.19.0",
+      "date": "2026-12-30T23:45:53Z"
+    },
+    {
+      "titre": "Place à la musique",
+      "texte": "Les bruits d'ambiance de la ville et de la forêt sont retirés. Les musiques restent.",
+      "version": "0.18.1",
+      "date": "2026-12-30T23:39:28Z"
     },
     {
       "titre": "Une troisième compétence au rang E",
-      "texte": "Passe l'épreuve du rang E à la guilde pour débloquer une nouvelle compétence, touche V : Cri de guerre, Pluie de météores, Volée céleste, Danse des ombres ou Sanctuaire, selon ta classe."
+      "texte": "Passe l'épreuve du rang E à la guilde pour débloquer une nouvelle compétence, touche V : Cri de guerre, Pluie de météores, Volée céleste, Danse des ombres ou Sanctuaire, selon ta classe.",
+      "version": "0.18.0",
+      "date": "2026-12-30T23:36:15Z"
     },
     {
       "titre": "Trois marchands ouvrent boutique",
-      "texte": "En ville, Perrine vend de quoi manger, Basile des fioles de soin et de mana, et Isaure rachète tes minerais contre des pièces. Clic droit pour leur parler."
+      "texte": "En ville, Perrine vend de quoi manger, Basile des fioles de soin et de mana, et Isaure rachète tes minerais contre des pièces. Clic droit pour leur parler.",
+      "version": "0.17.0",
+      "date": "2026-12-30T23:31:39Z"
     },
     {
       "titre": "Valdoria a sa musique",
-      "texte": "Sept musiques composées pour le royaume : la ville, les trois zones de la forêt, le combat contre L'Assoupi et la victoire. Le volume se règle dans les options du jeu, avec Musique."
+      "texte": "Sept musiques composées pour le royaume : la ville, les trois zones de la forêt, le combat contre L'Assoupi et la victoire. Le volume se règle dans les options du jeu, avec Musique.",
+      "version": "0.16.0",
+      "date": "2026-12-30T23:29:18Z"
     },
     {
       "titre": "La vie des monstres s'affiche",
-      "texte": "Une barre apparaît au-dessus d'un monstre quand tu le regardes ou qu'il se bat, et L'Assoupi a la sienne en haut de l'écran. Et bonne nouvelle : tu gardes tes objets quand tu meurs."
+      "texte": "Une barre apparaît au-dessus d'un monstre quand tu le regardes ou qu'il se bat, et L'Assoupi a la sienne en haut de l'écran. Et bonne nouvelle : tu gardes tes objets quand tu meurs.",
+      "version": "0.15.0",
+      "date": "2026-12-30T23:11:17Z"
     },
     {
       "titre": "Une tenue complète pour chaque classe",
-      "texte": "Tête, torse, jambes et bottes : chaque classe a sa tenue. Ton mentor te la remet avec ton arme. Si tu as déjà une classe, reparle-lui pour la recevoir."
+      "texte": "Tête, torse, jambes et bottes : chaque classe a sa tenue. Ton mentor te la remet avec ton arme. Si tu as déjà une classe, reparle-lui pour la recevoir.",
+      "version": "0.14.0",
+      "date": "2026-12-30T23:02:23Z"
     },
     {
       "titre": "L'Assoupi et les monstres de la forêt",
-      "texte": "Gelées d'ambre, loups-ronces, tisse-brumes et souches-marcheuses rôdent dans la forêt. Et dans l'Arbre-cœur, touche le cristal si tu oses réveiller L'Assoupi : celui qui le bat gagne l'arme de la forêt de sa classe."
+      "texte": "Gelées d'ambre, loups-ronces, tisse-brumes et souches-marcheuses rôdent dans la forêt. Et dans l'Arbre-cœur, touche le cristal si tu oses réveiller L'Assoupi : celui qui le bat gagne l'arme de la forêt de sa classe.",
+      "version": "0.13.0",
+      "date": "2026-12-30T22:52:40Z"
     },
     {
       "titre": "Deviens mineur",
-      "texte": "Prends la vieille pioche à l'entrée de la grotte de la forêt, puis garde le clic gauche sur un filon. Fer-mousse, ambre vive et cœur-de-souche repoussent après quelques minutes."
+      "texte": "Prends la vieille pioche à l'entrée de la grotte de la forêt, puis garde le clic gauche sur un filon. Fer-mousse, ambre vive et cœur-de-souche repoussent après quelques minutes.",
+      "version": "0.12.0",
+      "date": "2026-12-30T22:49:23Z"
     },
     {
       "titre": "Les maisons ouvrent leurs portes",
-      "texte": "Les 36 maisons de la ville se visitent, avec leurs étages, leurs chambres et leurs boutiques. La tour des mages, la guilde et la taverne aussi."
+      "texte": "Les 36 maisons de la ville se visitent, avec leurs étages, leurs chambres et leurs boutiques. La tour des mages, la guilde et la taverne aussi.",
+      "version": "0.11.0",
+      "date": "2026-12-30T22:47:45Z"
     },
     {
       "titre": "Rejoins une classe chez son mentor",
-      "texte": "Parle à l'un des cinq mentors de la ville pour rejoindre son ordre et recevoir ton arme. Tu peux changer quand tu veux : ton ancien mentor garde ton équipement jusqu'à ton retour."
+      "texte": "Parle à l'un des cinq mentors de la ville pour rejoindre son ordre et recevoir ton arme. Tu peux changer quand tu veux : ton ancien mentor garde ton équipement jusqu'à ton retour.",
+      "version": "0.11.0",
+      "date": "2026-12-30T22:46:35Z"
     },
     {
       "titre": "Une seule map pour tous",
-      "texte": "Le launcher installe et met à jour le monde « Royaume de Valdoria ». Tu gardes ta race, ta classe, tes quêtes et tes objets, et tu repars de l'entrée de la ville. Ce que tu construis hors de ton domaine est remplacé à chaque nouvelle map."
+      "texte": "Le launcher installe et met à jour le monde « Royaume de Valdoria ». Tu gardes ta race, ta classe, tes quêtes et tes objets, et tu repars de l'entrée de la ville. Ce que tu construis hors de ton domaine est remplacé à chaque nouvelle map.",
+      "version": "Launcher 0.1.3",
+      "date": "2026-12-30T22:11:23Z"
     },
     {
       "titre": "La guilde ouvre ses portes",
-      "texte": "Un tableau de quêtes, des rangs de F à S et des pièces à gagner. Trois quêtes t'attendent, puis l'épreuve du rang E. Le tableau est dans la guilde."
+      "texte": "Un tableau de quêtes, des rangs de F à S et des pièces à gagner. Trois quêtes t'attendent, puis l'épreuve du rang E. Le tableau est dans la guilde.",
+      "version": "0.10.0",
+      "date": "2026-12-30T22:00:13Z"
     },
     {
       "titre": "La carte de voyage",
-      "texte": "Appuie sur M pour ouvrir la carte de Valdoria et partir en forêt ou revenir en ville."
+      "texte": "Appuie sur M pour ouvrir la carte de Valdoria et partir en forêt ou revenir en ville.",
+      "version": "0.9.0",
+      "date": "2026-12-30T21:40:08Z"
     },
     {
       "titre": "Les compétences des classes",
-      "texte": "Deux compétences par classe, avec du mana. Reçois ton arme chez un mentor, puis utilise les touches R et C."
+      "texte": "Deux compétences par classe, avec du mana. Reçois ton arme chez un mentor, puis utilise les touches R et C.",
+      "version": "0.8.0",
+      "date": "2026-12-30T21:34:47Z"
     },
     {
       "titre": "Les armes de la forêt",
-      "texte": "Lame de ronces, Bâton de souche, Arc tisse-brume, Croc de loup-ronce et Cloche moussue. Tu les trouves dans l'onglet Combat du mode créatif."
+      "texte": "Lame de ronces, Bâton de souche, Arc tisse-brume, Croc de loup-ronce et Cloche moussue. Tu les trouves dans l'onglet Combat du mode créatif.",
+      "version": "0.7.0",
+      "date": "2026-12-30T21:00:22Z"
     },
     {
       "titre": "Des habitants à qui parler",
-      "texte": "Le roi, les cinq mentors, l'aubergiste et la réceptionniste de la guilde prennent vie. Clic droit pour leur parler."
+      "texte": "Le roi, les cinq mentors, l'aubergiste et la réceptionniste de la guilde prennent vie. Clic droit pour leur parler.",
+      "version": "0.6.0",
+      "date": "2026-12-30T20:55:23Z"
     },
     {
       "titre": "Armes mieux tenues",
-      "texte": "Les armes sont plus grandes, les bâtons sont tenus plus haut et l'arc se tend mieux."
+      "texte": "Les armes sont plus grandes, les bâtons sont tenus plus haut et l'arc se tend mieux.",
+      "version": "0.5.1",
+      "date": "2026-12-30T20:48:10Z"
     },
     {
       "titre": "Choisis ta race",
-      "texte": "Humain, elfe, nain ou homme-bête : le choix s'ouvre à ton arrivée dans le jeu. Seule l'apparence change. Pour changer plus tard, tape par exemple /race elfe."
+      "texte": "Humain, elfe, nain ou homme-bête : le choix s'ouvre à ton arrivée dans le jeu. Seule l'apparence change. Pour changer plus tard, tape par exemple /race elfe.",
+      "version": "0.5.0",
+      "date": "2026-12-30T20:44:33Z"
     },
     {
       "titre": "Un HUD plus travaillé",
-      "texte": "Moulures dorées, cases en bois sombre, médaillons et écu à rameaux : le HUD fait peau neuve."
+      "texte": "Moulures dorées, cases en bois sombre, médaillons et écu à rameaux : le HUD fait peau neuve.",
+      "version": "0.4.0",
+      "date": "2026-12-30T20:40:37Z"
     },
     {
       "titre": "Les cinq armes de départ",
-      "texte": "Lame d'écuyer, Branche d'apprenti, Arc de pisteur, Croc de ruelle et Cloche de novice. Tu les trouves dans l'onglet Combat du mode créatif."
+      "texte": "Lame d'écuyer, Branche d'apprenti, Arc de pisteur, Croc de ruelle et Cloche de novice. Tu les trouves dans l'onglet Combat du mode créatif.",
+      "version": "0.3.0",
+      "date": "2026-12-30T20:19:26Z"
     },
     {
       "titre": "Le HUD de Valdoria",
-      "texte": "La vie, la nourriture et la barre d'objets ont leur propre style. Les jauges s'effacent quand tu n'en as pas besoin."
+      "texte": "La vie, la nourriture et la barre d'objets ont leur propre style. Les jauges s'effacent quand tu n'en as pas besoin.",
+      "version": "0.2.0",
+      "date": "2026-12-30T20:13:44Z"
     },
     {
-      "titre": "Launcher 0.1.2",
-      "texte": "Minecraft démarre maintenant en français à la première installation."
+      "titre": "Minecraft démarre en français",
+      "texte": "C'est réglé tout seul à la première installation.",
+      "version": "Launcher 0.1.2",
+      "date": "2026-12-30T19:36:06Z"
+    },
+    {
+      "titre": "Des explications plus claires",
+      "texte": "Le launcher explique mieux comment lancer Valdoria : il faut choisir l'édition Java dans le launcher officiel.",
+      "version": "Launcher 0.1.1",
+      "date": "2026-12-30T19:27:37Z"
     },
     {
       "titre": "Premier essai du launcher",
-      "texte": "Cette version sert à vérifier l'installation et les mises à jour. Le royaume n'est pas encore ouvert."
+      "texte": "Cette version sert à vérifier l'installation et les mises à jour. Le royaume n'est pas encore ouvert.",
+      "version": "0.1.0",
+      "date": "2026-12-30T19:24:10Z"
     }
   ],
   "fichiers": [
@@ -211,9 +323,9 @@
     "taille": 6447550
   },
   "launcher": {
-    "version": "0.1.3",
-    "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/Valdoria-0.1.3.exe",
-    "sha256": "3387f68b8618ed2cb8df7c5ffc22d8567959d512cfff8e682a12cb4e4bc47a51",
-    "taille": 8380928
+    "version": "0.2.0",
+    "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/Valdoria-0.2.0.exe",
+    "sha256": "f9dff9d030a13303689a0ce3f3bc3c50b86f04056f851b13a889b66991a1b66e",
+    "taille": 8386560
   }
 }
