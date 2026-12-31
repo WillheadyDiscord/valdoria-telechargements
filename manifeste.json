@@ -8,6 +8,12 @@
   },
   "nouvelles": [
     {
+      "titre": "Les boss en cinq niveaux",
+      "texte": "Une stèle t'attend devant L'Assoupi, l'hydre, le Roi-Glacier et à l'entrée de la Vieille Monnaie. Clique dessus et choisis ton niveau, de I à V. Gagner ouvre le suivant : le boss est plus solide, frappe plus fort, a une attaque de plus dès le niveau III, et ses objets sont plus souvent épiques ou légendaires. À plusieurs, le meilleur niveau du groupe compte.",
+      "version": "0.91.0",
+      "date": "2026-12-31T23:16:05Z"
+    },
+    {
       "titre": "Les gardiens du Puits sans fond",
       "texte": "Tous les dix étages, le Puits sans fond a maintenant son gardien : la Barrique aux cercles de fer, la Veilleuse qui souffle les cierges, Mille-Marteaux, l'Allumeur qui marche au plafond et, tout en bas, vos propres reflets. Chacun a son point faible, à toi de le trouver. Le battre donne des pièces, un objet et le droit de repartir de l'étage suivant. Après l'étage 50, ils reviennent, plus forts.",
       "version": "0.90.0",
@@ -593,9 +599,9 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.90.0.jar",
-      "sha256": "2c3966a70d9c4d1ec54649afc83c99efe4332c750f8c59be3a4e43cbf2b4d747",
-      "taille": 53804391
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.91.0.jar",
+      "sha256": "b249d55239c400519aba33b17f33b1d609cb6c1178882ec625eeffdbba6f6a24",
+      "taille": 53868527
     },
     {
       "chemin": "mods/valdoria-musiques.jar",
