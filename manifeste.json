@@ -8,6 +8,12 @@
   },
   "nouvelles": [
     {
+      "titre": "Les gardiens du Puits sans fond",
+      "texte": "Tous les dix étages, le Puits sans fond a maintenant son gardien : la Barrique aux cercles de fer, la Veilleuse qui souffle les cierges, Mille-Marteaux, l'Allumeur qui marche au plafond et, tout en bas, vos propres reflets. Chacun a son point faible, à toi de le trouver. Le battre donne des pièces, un objet et le droit de repartir de l'étage suivant. Après l'étage 50, ils reviennent, plus forts.",
+      "version": "0.90.0",
+      "date": "2026-12-31T23:10:37Z"
+    },
+    {
       "titre": "Deux voies pour chaque classe",
       "texte": "Après le chevalier, les quatre autres classes ont leurs deux voies au niveau 30. Mage : Enlumineur et son dragon d'or, ou Occultiste et son œil géant. Archer : Frère des loups et sa meute, ou Œil-de-Lune et sa flèche énorme. Voleur : Bretteur, qui frappe à chaque esquive, ou Corbeau, qui devient une nuée. Prêtre : Oracle, qui remonte le temps et relève un ami à terre, ou Exorciste et son feu blanc. Chaque voie a sa tenue. Parle à ton mentor et gagne l'épreuve contre ton reflet. Le grand pouvoir se remplit en combat et part avec la touche Y.",
       "version": "0.89.0",
@@ -587,9 +593,9 @@
   "fichiers": [
     {
       "chemin": "mods/valdoria.jar",
-      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.89.0.jar",
-      "sha256": "2d4e6ea883916863f3df0caacf9e38911afcc7613a379c6dc896da94ae22e17b",
-      "taille": 52475758
+      "url": "https://raw.githubusercontent.com/WillheadyDiscord/valdoria-telechargements/main/fichiers/valdoria-0.90.0.jar",
+      "sha256": "2c3966a70d9c4d1ec54649afc83c99efe4332c750f8c59be3a4e43cbf2b4d747",
+      "taille": 53804391
     },
     {
       "chemin": "mods/valdoria-musiques.jar",
